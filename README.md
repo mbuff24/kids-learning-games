@@ -10,6 +10,7 @@ A collection of interactive HTML/JavaScript board games and study guides designe
 6. **🦉 [Fundations Unit 6 Review Adventure!](./fundations-unit-6/index.html)** — Interactive 2nd grade phonics & spelling practice (Long Vowels `a-e, e-e, i-e, o-e, u-e`, `-ive` Exception, `s` & `z` Sounds, Word Mark-Up, Spelling Practice for all 10 Review Words, and 6 Trick Words with 61 voice audio clips).
 7. **📸 [Zoom & Snap! Camera Ready Party](./camera-ready-game/index.html)** — Mario Party-style 1–2 player photography mini-game! Find the VIP character wearing the matching hat and holding the matching prop in a bustling crowd, frame them in your camera lens, and review your 5-round Polaroid Photo Album at the end.
 8. **🧸 [Pre-K Alphabet & Words Adventure!](./prek-learning-adventure/index.html)** — Interactive Pre-K study guide and game hub with a talking A–Z Alphabet Zoo, Matching Beginning Sounds to Words, Building Small 3-Letter Words (`CAT`, `DOG`, `SUN`, `PIG`), a 5×5 Picture Word Search, and Uppercase/Lowercase Letter Matching.
+9. **🍎 [Pre-K Letters A–F Picture Review Sheet](./prek-af-review-sheet/index.html)** — Interactive and 1-click printable 2-page Pre-K review sheet (ages 4–5) for identifying beginning-sound pictures for letters A–F, featuring tap-to-hear voice audio, optional picture labels/answer key, shuffleable picture mixes, and a bonus draw-a-line matching sheet.
 
 ## Running Locally
 

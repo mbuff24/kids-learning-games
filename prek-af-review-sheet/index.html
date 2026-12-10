@@ -1,0 +1,1140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Pre-K Letters A–F Picture Review Sheet! 🍎🐝🐱🐶🐘🐸</title>
+  <style>
+    :root {
+      --bg-top: #fef9c3;
+      --bg-mid: #e0f2fe;
+      --bg-bot: #fce7f3;
+      --primary: #2563eb;
+      --primary-dark: #1d4ed8;
+      --green: #16a34a;
+      --green-dark: #15803d;
+      --amber: #f59e0b;
+      --amber-dark: #d97706;
+      --pink: #db2777;
+      --pink-dark: #be185d;
+      --text-main: #1e293b;
+    }
+
+    * {
+      box-sizing: border-box;
+      user-select: none;
+      -webkit-user-select: none;
+      font-family: 'Comic Sans MS', 'Chalkboard SE', 'Rounded Mplus 1c', system-ui, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      padding: 0 0 40px;
+      min-height: 100vh;
+      background: linear-gradient(160deg, var(--bg-top) 0%, var(--bg-mid) 50%, var(--bg-bot) 100%);
+      color: var(--text-main);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      overflow-x: hidden;
+    }
+
+    #confetti-canvas {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 250;
+    }
+
+    /* Screen Toolbar (Hidden on Print) */
+    .toolbar {
+      width: 96%;
+      max-width: 1120px;
+      background: rgba(255, 255, 255, 0.96);
+      border-bottom: 5px solid var(--amber);
+      border-radius: 0 0 26px 26px;
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+      margin-bottom: 18px;
+    }
+
+    .toolbar-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .toolbar-brand .mascot {
+      font-size: 2.3rem;
+    }
+
+    .toolbar-brand h1 {
+      margin: 0;
+      font-size: clamp(1.1rem, 2.2vw, 1.55rem);
+      color: var(--primary-dark);
+    }
+
+    .toolbar-brand p {
+      margin: 2px 0 0;
+      font-size: 0.85rem;
+      color: #64748b;
+      font-weight: bold;
+    }
+
+    .toolbar-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .ctrl-btn {
+      background: #eff6ff;
+      border: 3px solid var(--primary);
+      border-radius: 50px;
+      padding: 6px 14px;
+      font-size: 0.92rem;
+      font-weight: 900;
+      color: var(--primary-dark);
+      cursor: pointer;
+      box-shadow: 0 3px 0 var(--primary-dark);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .ctrl-btn:active {
+      transform: translateY(2px);
+      box-shadow: 0 1px 0 var(--primary-dark);
+    }
+
+    .ctrl-btn.print-btn {
+      background: #dcfce7;
+      border-color: var(--green);
+      color: var(--green-dark);
+      box-shadow: 0 3px 0 var(--green-dark);
+    }
+
+    .ctrl-btn.active-toggle {
+      background: #fce7f3;
+      border-color: var(--pink);
+      color: var(--pink-dark);
+      box-shadow: 0 3px 0 var(--pink-dark);
+    }
+
+    .star-pill {
+      background: #fef3c7;
+      border: 3px solid var(--amber);
+      border-radius: 50px;
+      padding: 5px 14px;
+      font-size: 1rem;
+      font-weight: 900;
+      color: #b45309;
+      box-shadow: 0 3px 0 var(--amber-dark);
+    }
+
+    /* Live Feedback Toast Banner */
+    .feedback-bar {
+      width: 96%;
+      max-width: 1000px;
+      min-height: 44px;
+      background: #ffffff;
+      border: 3px solid #93c5fd;
+      border-radius: 20px;
+      padding: 8px 18px;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      font-size: clamp(1rem, 1.8vw, 1.25rem);
+      font-weight: 900;
+      color: var(--primary-dark);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    }
+
+    .feedback-bar.success {
+      background: #dcfce7;
+      border-color: var(--green);
+      color: var(--green-dark);
+    }
+
+    .feedback-bar.try-again {
+      background: #fef3c7;
+      border-color: var(--amber);
+      color: #b45309;
+    }
+
+    /* Worksheet Page Container (Sized nicely for both screen and US Letter printing!) */
+    .sheet-page {
+      width: 96%;
+      max-width: 1000px;
+      background: #ffffff;
+      border: 4px solid #cbd5e1;
+      border-radius: 28px;
+      padding: 24px 28px;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.09);
+      margin-bottom: 24px;
+    }
+
+    .sheet-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 12px;
+      border-bottom: 3px dashed #cbd5e1;
+      padding-bottom: 12px;
+      margin-bottom: 14px;
+    }
+
+    .sheet-title-group h2 {
+      margin: 0;
+      font-size: clamp(1.3rem, 2.5vw, 1.85rem);
+      color: #0f172a;
+    }
+
+    .sheet-title-group p {
+      margin: 4px 0 0;
+      font-size: 0.98rem;
+      color: #475569;
+      font-weight: bold;
+    }
+
+    .name-fields {
+      display: flex;
+      gap: 18px;
+      font-size: 1rem;
+      font-weight: 900;
+      color: #334155;
+      flex-wrap: wrap;
+    }
+
+    .name-line {
+      display: inline-block;
+      min-width: 160px;
+      border-bottom: 2.5px solid #334155;
+      margin-left: 6px;
+    }
+
+    .date-line {
+      display: inline-block;
+      min-width: 95px;
+      border-bottom: 2.5px solid #334155;
+      margin-left: 6px;
+    }
+
+    /* Sheet 1: Letter Rows (A-F) */
+    .letter-rows {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .letter-row {
+      display: grid;
+      grid-template-columns: 120px 1fr;
+      gap: 14px;
+      align-items: center;
+      background: #f8fafc;
+      border: 3px solid #e2e8f0;
+      border-radius: 22px;
+      padding: 10px 14px;
+      transition: border-color 0.2s, background 0.2s;
+    }
+
+    .letter-row.row-done {
+      background: #f0fdf4;
+      border-color: #86efac;
+    }
+
+    .letter-badge {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      border-radius: 18px;
+      padding: 10px 8px;
+      cursor: pointer;
+      border: 4px solid;
+      box-shadow: 0 4px 0 rgba(0, 0, 0, 0.14);
+      transition: transform 0.12s;
+      min-height: 98px;
+    }
+
+    .letter-badge:hover {
+      transform: scale(1.04);
+    }
+
+    .letter-badge:active {
+      transform: scale(0.97);
+    }
+
+    .letter-badge .big-pair {
+      font-size: clamp(2rem, 3.8vw, 2.75rem);
+      font-weight: 900;
+      line-height: 1;
+      letter-spacing: 2px;
+    }
+
+    .letter-badge .sound-cue {
+      font-size: 0.78rem;
+      font-weight: 900;
+      margin-top: 4px;
+      opacity: 0.85;
+    }
+
+    .letter-A { background: #fee2e2; border-color: #ef4444; color: #b91c1c; }
+    .letter-B { background: #dbeafe; border-color: #3b82f6; color: #1d4ed8; }
+    .letter-C { background: #fef3c7; border-color: #f59e0b; color: #b45309; }
+    .letter-D { background: #dcfce7; border-color: #22c55e; color: #15803d; }
+    .letter-E { background: #f3e8ff; border-color: #a855f7; color: #7e22ce; }
+    .letter-F { background: #fce7f3; border-color: #ec4899; color: #be185d; }
+
+    .pictures-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+
+    .pic-card {
+      background: #ffffff;
+      border: 3px dashed #cbd5e1;
+      border-radius: 20px;
+      padding: 10px 8px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      position: relative;
+      min-height: 104px;
+      transition: transform 0.14s, border-color 0.2s, background 0.2s, box-shadow 0.2s;
+    }
+
+    .pic-card:hover {
+      transform: translateY(-3px);
+      border-color: #60a5fa;
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+    }
+
+    .pic-emoji {
+      font-size: clamp(2.8rem, 5vw, 3.6rem);
+      line-height: 1.1;
+    }
+
+    .pic-label {
+      margin-top: 4px;
+      font-size: 0.92rem;
+      font-weight: 900;
+      color: #334155;
+      display: none;
+    }
+
+    body.show-labels .pic-label {
+      display: block;
+    }
+
+    /* Circled correct state */
+    .pic-card.found {
+      border: 5px solid var(--green);
+      border-radius: 50%;
+      background: #dcfce7;
+      box-shadow: 0 0 0 4px #bbf7d0;
+      animation: popFound 0.32s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .pic-card.found::after {
+      content: "✅";
+      position: absolute;
+      top: 4px;
+      right: 8px;
+      font-size: 1.15rem;
+    }
+
+    /* Parent Answer Key highlight */
+    body.show-answers .pic-card[data-correct="true"] {
+      border: 4px solid var(--green);
+      background: #ecfdf5;
+    }
+
+    body.show-answers .pic-card[data-correct="true"]::before {
+      content: "★";
+      position: absolute;
+      top: 4px;
+      left: 8px;
+      color: var(--green);
+      font-size: 1.1rem;
+      font-weight: 900;
+    }
+
+    .pic-card.wrong-wiggle {
+      border-color: #f59e0b;
+      background: #fef3c7;
+      animation: wiggle 0.38s;
+    }
+
+    @keyframes popFound {
+      0% { transform: scale(0.8); }
+      100% { transform: scale(1); }
+    }
+
+    @keyframes wiggle {
+      0%, 100% { transform: translateX(0); }
+      25% { transform: translateX(-6px) rotate(-3deg); }
+      75% { transform: translateX(6px) rotate(3deg); }
+    }
+
+    /* Sheet 2: Draw-a-Line / Tap-to-Match A-F */
+    .match-board {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1fr 120px 1fr;
+      align-items: center;
+      gap: 10px;
+      margin-top: 8px;
+    }
+
+    .match-col {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .match-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: #f8fafc;
+      border: 3px solid #cbd5e1;
+      border-radius: 20px;
+      padding: 10px 18px;
+      cursor: pointer;
+      min-height: 82px;
+      transition: transform 0.12s, border-color 0.2s, background 0.2s;
+    }
+
+    .match-item:hover {
+      transform: translateY(-2px);
+      border-color: #60a5fa;
+    }
+
+    .match-item.selected {
+      border: 4px solid var(--amber);
+      background: #fef9c3;
+      box-shadow: 0 0 0 4px #fde68a;
+    }
+
+    .match-item.matched {
+      border: 4px solid var(--green);
+      background: #dcfce7;
+    }
+
+    .match-dot {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      border: 3px solid #334155;
+      background: #ffffff;
+      flex-shrink: 0;
+    }
+
+    .match-item.matched .match-dot {
+      background: var(--green);
+      border-color: var(--green-dark);
+    }
+
+    .match-pic-wrap {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .match-emoji {
+      font-size: 2.8rem;
+      line-height: 1;
+    }
+
+    .match-letter-text {
+      font-size: 2.2rem;
+      font-weight: 900;
+      letter-spacing: 3px;
+    }
+
+    .match-center-svg {
+      width: 100%;
+      height: 100%;
+      min-height: 540px;
+      overflow: visible;
+    }
+
+    .sheet-footer-note {
+      margin-top: 12px;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #64748b;
+      font-weight: bold;
+    }
+
+    /* Mobile tweaks */
+    @media (max-width: 680px) {
+      .letter-row {
+        grid-template-columns: 1fr;
+      }
+      .letter-badge {
+        min-height: 64px;
+        flex-direction: row;
+        gap: 12px;
+      }
+      .pictures-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .match-board {
+        grid-template-columns: 1fr 48px 1fr;
+      }
+      .match-item {
+        padding: 8px 10px;
+      }
+      .match-emoji {
+        font-size: 2.2rem;
+      }
+      .match-letter-text {
+        font-size: 1.7rem;
+      }
+    }
+
+    /* =========================================================================
+       PRINT STYLES — Crisp 2-Page US Letter Pre-K Worksheet!
+       ========================================================================= */
+    @media print {
+      @page {
+        size: letter portrait;
+        margin: 0.4in 0.45in;
+      }
+
+      body {
+        background: #ffffff !important;
+        padding: 0 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      .toolbar,
+      .feedback-bar,
+      #confetti-canvas {
+        display: none !important;
+      }
+
+      .sheet-page {
+        width: 100% !important;
+        max-width: none !important;
+        border: none !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+        padding: 0 !important;
+        margin: 0 !important;
+      }
+
+      .sheet-page.page-two {
+        page-break-before: always;
+        break-before: page;
+      }
+
+      .sheet-header {
+        padding-bottom: 8px;
+        margin-bottom: 10px;
+      }
+
+      .sheet-title-group h2 {
+        font-size: 1.45rem;
+      }
+
+      .sheet-title-group p {
+        font-size: 0.9rem;
+      }
+
+      .letter-rows {
+        gap: 8px;
+      }
+
+      .letter-row {
+        grid-template-columns: 98px 1fr;
+        padding: 7px 10px;
+        border: 2px solid #94a3b8;
+        background: #ffffff !important;
+        border-radius: 14px;
+        break-inside: avoid;
+      }
+
+      .letter-badge {
+        min-height: 82px;
+        box-shadow: none !important;
+        border-width: 3px;
+        padding: 6px;
+      }
+
+      .letter-badge .big-pair {
+        font-size: 2.15rem;
+      }
+
+      .letter-badge .sound-cue {
+        display: none;
+      }
+
+      .pic-card {
+        min-height: 86px;
+        border: 2px dashed #94a3b8;
+        border-radius: 14px;
+        padding: 6px;
+        box-shadow: none !important;
+      }
+
+      .pic-emoji {
+        font-size: 2.85rem;
+      }
+
+      .match-item {
+        min-height: 84px;
+        border: 2px solid #94a3b8;
+        background: #ffffff !important;
+      }
+
+      .match-center-svg {
+        min-height: 560px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <canvas id="confetti-canvas"></canvas>
+
+  <!-- Interactive Toolbar (automatically hidden when printing) -->
+  <header class="toolbar">
+    <div class="toolbar-brand">
+      <div class="mascot">🧸</div>
+      <div>
+        <h1>Pre-K Letters A–F Picture Review Sheet</h1>
+        <p>Tap pictures to play with voice audio — or click Print for a ready-to-circle worksheet!</p>
+      </div>
+    </div>
+    <div class="toolbar-controls">
+      <a class="ctrl-btn" href="../index.html">🏠 Arcade</a>
+      <button class="ctrl-btn print-btn" onclick="window.print()">🖨️ Print Worksheet</button>
+      <button class="ctrl-btn" onclick="shuffleWorksheet()">🔄 New Picture Mix</button>
+      <button class="ctrl-btn" id="labels-toggle">🏷️ Labels: OFF</button>
+      <button class="ctrl-btn" id="answers-toggle">✅ Answer Key</button>
+      <button class="ctrl-btn" id="voice-toggle">🔊 Voice On</button>
+      <div class="star-pill">⭐ <span id="star-count">0</span></div>
+    </div>
+  </header>
+
+  <div class="feedback-bar" id="feedback-bar">
+    👆 Tap any letter (A–F) to hear its sound, then tap every picture in that row that starts with that letter!
+  </div>
+
+  <!-- SHEET 1: Circle the Pictures That Start With A-F -->
+  <section class="sheet-page" id="sheet-1">
+    <div class="sheet-header">
+      <div class="sheet-title-group">
+        <h2>✏️ Beginning Sounds Review: Letters A – F</h2>
+        <p>Say each picture out loud. Circle the pictures in each row that start with the letter!</p>
+      </div>
+      <div class="name-fields">
+        <div>Name:<span class="name-line"></span></div>
+        <div>Date:<span class="date-line"></span></div>
+      </div>
+    </div>
+
+    <div class="letter-rows" id="letter-rows"></div>
+
+    <div class="sheet-footer-note">
+      ⭐ Pre-K Phonics Review (Ages 4–5) — Short vowels for A (/ă/) &amp; E (/ĕ/), hard C (/k/).
+    </div>
+  </section>
+
+  <!-- SHEET 2: Bonus Draw-a-Line / Tap-to-Match Page -->
+  <section class="sheet-page page-two" id="sheet-2">
+    <div class="sheet-header">
+      <div class="sheet-title-group">
+        <h2>🖍️ Bonus Page: Match Each Picture to Its Letter (A – F)</h2>
+        <p>Draw a line (or tap on screen!) from each picture to the letter it starts with!</p>
+      </div>
+      <div class="name-fields">
+        <div>Name:<span class="name-line"></span></div>
+      </div>
+    </div>
+
+    <div class="match-board" id="match-board">
+      <div class="match-col" id="match-left"></div>
+      <svg class="match-center-svg" id="match-svg" viewBox="0 0 120 560" preserveAspectRatio="none"></svg>
+      <div class="match-col" id="match-right"></div>
+    </div>
+
+    <div class="sheet-footer-note">
+      🌟 Great job practicing your A, B, C, D, E, and F beginning sounds!
+    </div>
+  </section>
+
+  <script>
+    // =========================================================================
+    // PRE-K A–F UNMISTAKABLE PICTURE BANK (Pure Pre-K Beginning Sounds!)
+    // Short /ă/ for A, /b/ for B, hard /k/ for C, /d/ for D, short /ĕ/ for E, /f/ for F
+    // =========================================================================
+    const LETTERS = [
+      { letter: 'A', pair: 'A a', cue: '🔊 /ă/ apple', color: '#ef4444' },
+      { letter: 'B', pair: 'B b', cue: '🔊 /b/ banana', color: '#3b82f6' },
+      { letter: 'C', pair: 'C c', cue: '🔊 /k/ cat', color: '#f59e0b' },
+      { letter: 'D', pair: 'D d', cue: '🔊 /d/ dog', color: '#22c55e' },
+      { letter: 'E', pair: 'E e', cue: '🔊 /ĕ/ elephant', color: '#a855f7' },
+      { letter: 'F', pair: 'F f', cue: '🔊 /f/ frog', color: '#ec4899' }
+    ];
+
+    const PICTURE_BANK = {
+      A: [
+        { id: 'apple',     name: 'Apple',     emoji: '🍎', letter: 'A' },
+        { id: 'ant',       name: 'Ant',       emoji: '🐜', letter: 'A' },
+        { id: 'alligator', name: 'Alligator', emoji: '🐊', letter: 'A' },
+        { id: 'astronaut', name: 'Astronaut', emoji: '👩‍🚀', letter: 'A' }
+      ],
+      B: [
+        { id: 'banana',    name: 'Banana',    emoji: '🍌', letter: 'B' },
+        { id: 'bee',       name: 'Bee',       emoji: '🐝', letter: 'B' },
+        { id: 'bus',       name: 'Bus',       emoji: '🚌', letter: 'B' },
+        { id: 'bear',      name: 'Bear',      emoji: '🐻', letter: 'B' },
+        { id: 'butterfly', name: 'Butterfly', emoji: '🦋', letter: 'B' },
+        { id: 'boat',      name: 'Boat',      emoji: '⛵', letter: 'B' }
+      ],
+      C: [
+        { id: 'cat',       name: 'Cat',       emoji: '🐱', letter: 'C' },
+        { id: 'car',       name: 'Car',       emoji: '🚗', letter: 'C' },
+        { id: 'cupcake',   name: 'Cupcake',   emoji: '🧁', letter: 'C' },
+        { id: 'cow',       name: 'Cow',       emoji: '🐄', letter: 'C' },
+        { id: 'corn',      name: 'Corn',      emoji: '🌽', letter: 'C' },
+        { id: 'cookie',    name: 'Cookie',    emoji: '🍪', letter: 'C' }
+      ],
+      D: [
+        { id: 'dog',       name: 'Dog',       emoji: '🐶', letter: 'D' },
+        { id: 'duck',      name: 'Duck',      emoji: '🦆', letter: 'D' },
+        { id: 'donut',     name: 'Donut',     emoji: '🍩', letter: 'D' },
+        { id: 'dinosaur',  name: 'Dinosaur',  emoji: '🦕', letter: 'D' },
+        { id: 'drum',      name: 'Drum',      emoji: '🥁', letter: 'D' },
+        { id: 'dolphin',   name: 'Dolphin',   emoji: '🐬', letter: 'D' }
+      ],
+      E: [
+        { id: 'elephant',  name: 'Elephant',  emoji: '🐘', letter: 'E' },
+        { id: 'egg',       name: 'Egg',       emoji: '🥚', letter: 'E' },
+        { id: 'envelope',  name: 'Envelope',  emoji: '✉️', letter: 'E' }
+      ],
+      F: [
+        { id: 'frog',      name: 'Frog',      emoji: '🐸', letter: 'F' },
+        { id: 'fish',      name: 'Fish',      emoji: '🐟', letter: 'F' },
+        { id: 'fox',       name: 'Fox',       emoji: '🦊', letter: 'F' },
+        { id: 'flower',    name: 'Flower',    emoji: '🌸', letter: 'F' },
+        { id: 'firetruck', name: 'Fire Truck',emoji: '🚒', letter: 'F' },
+        { id: 'fries',     name: 'Fries',     emoji: '🍟', letter: 'F' }
+      ]
+    };
+
+    // Curated default Sheet 1 (cleanest, most iconic 4-year-old pictures!)
+    const DEFAULT_SHEET1 = [
+      { letter: 'A', items: [PICTURE_BANK.A[0], PICTURE_BANK.B[2], PICTURE_BANK.A[1], PICTURE_BANK.A[2]] }, // Apple, Bus, Ant, Alligator
+      { letter: 'B', items: [PICTURE_BANK.B[0], PICTURE_BANK.F[0], PICTURE_BANK.B[1], PICTURE_BANK.B[3]] }, // Banana, Frog, Bee, Bear
+      { letter: 'C', items: [PICTURE_BANK.C[0], PICTURE_BANK.D[0], PICTURE_BANK.C[1], PICTURE_BANK.C[2]] }, // Cat, Dog, Car, Cupcake
+      { letter: 'D', items: [PICTURE_BANK.D[1], PICTURE_BANK.E[0], PICTURE_BANK.D[0], PICTURE_BANK.D[2]] }, // Duck, Elephant, Dog, Donut
+      { letter: 'E', items: [PICTURE_BANK.E[1], PICTURE_BANK.C[0], PICTURE_BANK.E[0], PICTURE_BANK.E[2]] }, // Egg, Cat, Elephant, Envelope
+      { letter: 'F', items: [PICTURE_BANK.F[0], PICTURE_BANK.F[1], PICTURE_BANK.C[1], PICTURE_BANK.F[2]] }  // Frog, Fish, Car, Fox
+    ];
+
+    // =========================================================================
+    // STATE & AUDIO
+    // =========================================================================
+    let voiceEnabled = true;
+    let stars = 0;
+    let sheet1Rows = [];
+    let foundSet = new Set(); // "A-0", "A-2", etc.
+
+    let matchLeftItems = [];
+    let matchRightLetters = [];
+    let selectedLeftIdx = null;
+    let matchedPairs = {}; // leftIdx -> rightIdx
+
+    const feedbackEl = document.getElementById('feedback-bar');
+    const starCountEl = document.getElementById('star-count');
+
+    let audioCtx = null;
+    function getAudioCtx() {
+      if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      if (audioCtx.state === 'suspended') audioCtx.resume();
+      return audioCtx;
+    }
+
+    function playChime(freq = 540, type = 'sine', dur = 0.14, vol = 0.2) {
+      if (!voiceEnabled) return;
+      try {
+        const ctx = getAudioCtx();
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = type;
+        osc.frequency.setValueAtTime(freq, ctx.currentTime);
+        gain.gain.setValueAtTime(vol, ctx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + dur);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start();
+        osc.stop(ctx.currentTime + dur);
+      } catch (e) {}
+    }
+
+    function playYay() {
+      playChime(523.25, 'sine', 0.12, 0.22);
+      setTimeout(() => playChime(659.25, 'sine', 0.12, 0.22), 85);
+      setTimeout(() => playChime(783.99, 'sine', 0.22, 0.24), 170);
+    }
+
+    function playBoing() {
+      playChime(240, 'triangle', 0.16, 0.16);
+    }
+
+    let currentAudio = null;
+    function playClip(clipName, fallbackText = '') {
+      if (!voiceEnabled) return;
+      try {
+        if (currentAudio) {
+          currentAudio.pause();
+          currentAudio.currentTime = 0;
+        }
+        const audio = new Audio(`audio/${clipName}.m4a`);
+        currentAudio = audio;
+        audio.play().catch(() => {
+          if (fallbackText) speakFallback(fallbackText);
+        });
+      } catch (e) {
+        if (fallbackText) speakFallback(fallbackText);
+      }
+    }
+
+    function speakFallback(text) {
+      if (!voiceEnabled || !('speechSynthesis' in window)) return;
+      try {
+        window.speechSynthesis.cancel();
+        const u = new SpeechSynthesisUtterance(text);
+        u.lang = 'en-US';
+        u.rate = 0.88;
+        window.speechSynthesis.speak(u);
+      } catch (e) {}
+    }
+
+    function setFeedback(msg, tone = '') {
+      feedbackEl.className = 'feedback-bar ' + tone;
+      feedbackEl.textContent = msg;
+    }
+
+    function addStar(n = 1) {
+      stars += n;
+      starCountEl.textContent = stars;
+    }
+
+    function shuffleArr(arr) {
+      const a = arr.slice();
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    }
+
+    // =========================================================================
+    // BUILD & RENDER SHEET 1 (Circle the Pictures A-F)
+    // =========================================================================
+    function buildRandomSheet1() {
+      const allLetters = ['A', 'B', 'C', 'D', 'E', 'F'];
+      return allLetters.map(ltr => {
+        const matchesPool = shuffleArr(PICTURE_BANK[ltr]);
+        // Pick 2 or 3 correct matches (E has 3 max, others 4-6)
+        const numCorrect = Math.random() < 0.55 ? 3 : 2;
+        const chosenCorrect = matchesPool.slice(0, numCorrect);
+
+        const distractorPool = shuffleArr(
+          allLetters.filter(other => other !== ltr).flatMap(other => PICTURE_BANK[other])
+        );
+        const chosenDistractors = distractorPool.slice(0, 4 - numCorrect);
+
+        return {
+          letter: ltr,
+          items: shuffleArr([...chosenCorrect, ...chosenDistractors])
+        };
+      });
+    }
+
+    function renderSheet1() {
+      const container = document.getElementById('letter-rows');
+      container.innerHTML = sheet1Rows.map(row => {
+        const meta = LETTERS.find(l => l.letter === row.letter);
+        const totalCorrectInRow = row.items.filter(it => it.letter === row.letter).length;
+        const foundInRow = row.items.filter((it, idx) => it.letter === row.letter && foundSet.has(`${row.letter}-${idx}`)).length;
+        const isRowDone = foundInRow === totalCorrectInRow;
+
+        const cardsHTML = row.items.map((item, idx) => {
+          const key = `${row.letter}-${idx}`;
+          const isCorrect = item.letter === row.letter;
+          const isFound = foundSet.has(key);
+          return `
+            <div class="pic-card ${isFound ? 'found' : ''}"
+                 data-correct="${isCorrect}"
+                 id="card-${key}"
+                 onclick="tapPicture('${row.letter}', ${idx})">
+              <div class="pic-emoji">${item.emoji}</div>
+              <div class="pic-label">${item.name}</div>
+            </div>
+          `;
+        }).join('');
+
+        return `
+          <div class="letter-row ${isRowDone ? 'row-done' : ''}">
+            <div class="letter-badge letter-${row.letter}" onclick="tapLetter('${row.letter}')">
+              <div class="big-pair">${meta.pair}</div>
+              <div class="sound-cue">${meta.cue}</div>
+            </div>
+            <div class="pictures-grid">${cardsHTML}</div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    window.tapLetter = function(ltr) {
+      const meta = LETTERS.find(l => l.letter === ltr);
+      playClip(`letter_${ltr}`, `${ltr}! Find the pictures that start with ${ltr}!`);
+      setFeedback(`🔊 Letter ${meta.pair} — Find all the pictures in this row that start with ${ltr}!`);
+    };
+
+    window.tapPicture = function(rowLetter, idx) {
+      const row = sheet1Rows.find(r => r.letter === rowLetter);
+      const item = row.items[idx];
+      const key = `${rowLetter}-${idx}`;
+
+      playClip(`pic_${item.id}`, item.name);
+
+      if (item.letter === rowLetter) {
+        if (!foundSet.has(key)) {
+          foundSet.add(key);
+          playYay();
+          addStar(1);
+          renderSheet1();
+
+          const totalAll = sheet1Rows.reduce((acc, r) => acc + r.items.filter(i => i.letter === r.letter).length, 0);
+          if (foundSet.size === totalAll) {
+            setFeedback(`🎉 AMAZING! You found EVERY A–F picture on the whole review sheet!`, 'success');
+            burstConfetti();
+          } else {
+            setFeedback(`✅ Yay! ${item.emoji} ${item.name} starts with ${rowLetter}!`, 'success');
+          }
+        } else {
+          setFeedback(`✅ ${item.emoji} ${item.name} starts with ${rowLetter}!`, 'success');
+        }
+      } else {
+        playBoing();
+        const card = document.getElementById(`card-${key}`);
+        if (card) {
+          card.classList.remove('wrong-wiggle');
+          void card.offsetWidth;
+          card.classList.add('wrong-wiggle');
+          setTimeout(() => card.classList.remove('wrong-wiggle'), 450);
+        }
+        setFeedback(`🤔 Listen closely! ${item.emoji} ${item.name} starts with ${item.letter}, not ${rowLetter}. Try another picture!`, 'try-again');
+      }
+    };
+
+    // =========================================================================
+    // BUILD & RENDER SHEET 2 (Draw-a-Line / Tap-to-Match A-F)
+    // =========================================================================
+    function buildMatchSheet(useDefaults = false) {
+      if (useDefaults) {
+        matchLeftItems = [
+          PICTURE_BANK.A[0], // Apple
+          PICTURE_BANK.B[2], // Bus
+          PICTURE_BANK.C[1], // Car
+          PICTURE_BANK.D[0], // Dog
+          PICTURE_BANK.E[0], // Elephant
+          PICTURE_BANK.F[0]  // Frog
+        ];
+        // Clean scrambled order so no line goes straight across!
+        matchRightLetters = ['C', 'F', 'A', 'E', 'B', 'D'];
+      } else {
+        matchLeftItems = shuffleArr(['A', 'B', 'C', 'D', 'E', 'F']).map(ltr => {
+          const pool = PICTURE_BANK[ltr];
+          return pool[Math.floor(Math.random() * pool.length)];
+        });
+        matchRightLetters = shuffleArr(['A', 'B', 'C', 'D', 'E', 'F']);
+      }
+      selectedLeftIdx = null;
+      matchedPairs = {};
+      renderMatchSheet();
+    }
+
+    function renderMatchSheet() {
+      const leftEl = document.getElementById('match-left');
+      const rightEl = document.getElementById('match-right');
+
+      leftEl.innerHTML = matchLeftItems.map((item, idx) => {
+        const isMatched = matchedPairs[idx] !== undefined;
+        const isSelected = selectedLeftIdx === idx;
+        return `
+          <div class="match-item ${isMatched ? 'matched' : ''} ${isSelected ? 'selected' : ''}"
+               onclick="tapMatchLeft(${idx})">
+            <div class="match-pic-wrap">
+              <span class="match-emoji">${item.emoji}</span>
+              <span class="pic-label" style="margin:0;font-size:1.1rem;">${item.name}</span>
+            </div>
+            <div class="match-dot"></div>
+          </div>
+        `;
+      }).join('');
+
+      const matchedRightSet = new Set(Object.values(matchedPairs));
+      rightEl.innerHTML = matchRightLetters.map((ltr, idx) => {
+        const meta = LETTERS.find(l => l.letter === ltr);
+        const isMatched = matchedRightSet.has(idx);
+        return `
+          <div class="match-item ${isMatched ? 'matched' : ''}"
+               onclick="tapMatchRight(${idx})">
+            <div class="match-dot"></div>
+            <span class="match-letter-text" style="color:${meta.color};">${meta.pair}</span>
+          </div>
+        `;
+      }).join('');
+
+      drawMatchLines();
+    }
+
+    function drawMatchLines() {
+      const svg = document.getElementById('match-svg');
+      const stepY = 560 / 6;
+      const lines = Object.entries(matchedPairs).map(([lIdx, rIdx]) => {
+        const y1 = Number(lIdx) * stepY + stepY / 2;
+        const y2 = Number(rIdx) * stepY + stepY / 2;
+        const ltr = matchLeftItems[lIdx].letter;
+        const meta = LETTERS.find(l => l.letter === ltr);
+        return `<line x1="0" y1="${y1}" x2="120" y2="${y2}" stroke="${meta.color}" stroke-width="7" stroke-linecap="round" />`;
+      }).join('');
+      svg.innerHTML = lines;
+    }
+
+    window.tapMatchLeft = function(idx) {
+      const item = matchLeftItems[idx];
+      playClip(`pic_${item.id}`, item.name);
+      if (matchedPairs[idx] !== undefined) return;
+      selectedLeftIdx = idx;
+      setFeedback(`👆 Now tap the letter that ${item.emoji} ${item.name} starts with!`);
+      renderMatchSheet();
+    };
+
+    window.tapMatchRight = function(rIdx) {
+      const ltr = matchRightLetters[rIdx];
+      if (selectedLeftIdx === null) {
+        playClip(`letter_${ltr}`, ltr);
+        setFeedback(`👈 First tap a picture on the left, then tap its matching letter!`);
+        return;
+      }
+      const item = matchLeftItems[selectedLeftIdx];
+      if (item.letter === ltr) {
+        matchedPairs[selectedLeftIdx] = rIdx;
+        selectedLeftIdx = null;
+        playYay();
+        addStar(1);
+        renderMatchSheet();
+        if (Object.keys(matchedPairs).length === 6) {
+          setFeedback(`🎉 SUPERSTAR! You matched all 6 A–F pictures to their letters!`, 'success');
+          burstConfetti();
+        } else {
+          setFeedback(`✅ Great match! ${item.emoji} ${item.name} starts with ${ltr}!`, 'success');
+        }
+      } else {
+        playBoing();
+        setFeedback(`🤔 Almost! ${item.emoji} ${item.name} does not start with ${ltr}. Try another letter!`, 'try-again');
+      }
+    };
+
+    // =========================================================================
+    // TOOLBAR CONTROLS & CONFETTI
+    // =========================================================================
+    window.shuffleWorksheet = function() {
+      foundSet.clear();
+      sheet1Rows = buildRandomSheet1();
+      renderSheet1();
+      buildMatchSheet(false);
+      setFeedback(`🔄 Fresh A–F picture mix ready! Tap any letter or click Print Worksheet!`);
+    };
+
+    document.getElementById('labels-toggle').addEventListener('click', function() {
+      const on = document.body.classList.toggle('show-labels');
+      this.textContent = on ? '🏷️ Labels: ON' : '🏷️ Labels: OFF';
+      this.classList.toggle('active-toggle', on);
+    });
+
+    document.getElementById('answers-toggle').addEventListener('click', function() {
+      const on = document.body.classList.toggle('show-answers');
+      this.textContent = on ? '✅ Answer Key: ON' : '✅ Answer Key';
+      this.classList.toggle('active-toggle', on);
+    });
+
+    document.getElementById('voice-toggle').addEventListener('click', function() {
+      voiceEnabled = !voiceEnabled;
+      this.textContent = voiceEnabled ? '🔊 Voice On' : '🔇 Muted';
+      if (!voiceEnabled && currentAudio) currentAudio.pause();
+    });
+
+    // Confetti
+    const canvas = document.getElementById('confetti-canvas');
+    const ctx = canvas.getContext('2d');
+    function resizeCanvas() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+    window.addEventListener('resize', resizeCanvas);
+    resizeCanvas();
+
+    function burstConfetti() {
+      const pieces = Array.from({ length: 80 }, () => ({
+        x: Math.random() * canvas.width,
+        y: -20 - Math.random() * 200,
+        size: 9 + Math.random() * 8,
+        vy: 3 + Math.random() * 4,
+        vx: -2 + Math.random() * 4,
+        color: ['#ef4444', '#3b82f6', '#f59e0b', '#22c55e', '#a855f7', '#ec4899'][Math.floor(Math.random() * 6)],
+        rot: Math.random() * 360
+      }));
+      let frames = 0;
+      function step() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        pieces.forEach(p => {
+          p.x += p.vx;
+          p.y += p.vy;
+          p.rot += 5;
+          ctx.save();
+          ctx.translate(p.x, p.y);
+          ctx.rotate((p.rot * Math.PI) / 180);
+          ctx.fillStyle = p.color;
+          ctx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size);
+          ctx.restore();
+        });
+        frames++;
+        if (frames < 140) requestAnimationFrame(step);
+        else ctx.clearRect(0, 0, canvas.width, canvas.height);
+      }
+      step();
+    }
+
+    // Init with curated cleanest A–F pictures
+    sheet1Rows = DEFAULT_SHEET1;
+    renderSheet1();
+    buildMatchSheet(true);
+  </script>
+</body>
+</html>
