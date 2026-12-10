@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Fundations Unit 6 Review Adventure! 🦉✨</title>
+  <title>Fundations Unit 6 Review Adventure (Challenge Edition)! 🦉🔥</title>
   <style>
     :root {
       --bg-top: #ccfbf1;
@@ -28,6 +28,11 @@
       user-select: none;
       -webkit-user-select: none;
       font-family: 'Comic Sans MS', 'Chalkboard SE', 'Rounded Mplus 1c', system-ui, sans-serif;
+    }
+
+    input[type="text"] {
+      user-select: text;
+      -webkit-user-select: text;
     }
 
     body {
@@ -83,13 +88,13 @@
 
     .brand h1 {
       margin: 0;
-      font-size: clamp(1.25rem, 2.5vw, 2rem);
+      font-size: clamp(1.2rem, 2.3vw, 1.95rem);
       color: var(--primary-dark);
     }
 
     .brand p {
       margin: 2px 0 0;
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       color: #475569;
       font-weight: bold;
     }
@@ -105,8 +110,8 @@
       background: #fef3c7;
       border: 3px solid var(--amber);
       border-radius: 50px;
-      padding: 6px 16px;
-      font-size: 1.2rem;
+      padding: 6px 14px;
+      font-size: 1.1rem;
       font-weight: 900;
       color: #b45309;
       display: flex;
@@ -115,12 +120,23 @@
       box-shadow: 0 3px 0 var(--amber-dark);
     }
 
+    .streak-pill {
+      background: #fee2e2;
+      border: 3px solid #f97316;
+      border-radius: 50px;
+      padding: 6px 14px;
+      font-size: 1.05rem;
+      font-weight: 900;
+      color: #c2410c;
+      box-shadow: 0 3px 0 #ea580c;
+    }
+
     .sound-btn {
       background: #ccfbf1;
       border: 3px solid var(--primary);
       border-radius: 50px;
       padding: 6px 14px;
-      font-size: 1rem;
+      font-size: 0.95rem;
       font-weight: bold;
       color: var(--primary-dark);
       cursor: pointer;
@@ -140,7 +156,7 @@
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
-      gap: 10px;
+      gap: 8px;
       padding: 14px 12px 6px;
     }
 
@@ -148,8 +164,8 @@
       background: #ffffff;
       border: 3px solid #cbd5e1;
       border-radius: 20px;
-      padding: clamp(10px, 1vh, 14px) clamp(14px, 1.4vw, 22px);
-      font-size: clamp(0.92rem, 1.25vw, 1.15rem);
+      padding: clamp(9px, 0.9vh, 13px) clamp(12px, 1.3vw, 20px);
+      font-size: clamp(0.88rem, 1.15vw, 1.08rem);
       font-weight: 900;
       color: #475569;
       cursor: pointer;
@@ -171,13 +187,19 @@
       box-shadow: 0 4px 0 #134e4a;
     }
 
+    .tab-btn.exam-tab.active {
+      background: #ea580c;
+      border-color: #9a3412;
+      box-shadow: 0 4px 0 #7c2d12;
+    }
+
     .tab-badge {
       background: #dcfce7;
       color: #15803d;
-      font-size: 0.84rem;
+      font-size: 0.8rem;
       padding: 2px 7px;
       border-radius: 12px;
-      margin-left: 4px;
+      margin-left: 2px;
     }
 
     /* Main Stage */
@@ -204,7 +226,7 @@
       flex-direction: column;
       align-items: center;
       text-align: center;
-      min-height: 480px;
+      min-height: 490px;
       justify-content: space-between;
       position: relative;
     }
@@ -221,7 +243,7 @@
     }
 
     .mode-title {
-      font-size: clamp(1.15rem, 2vw, 1.55rem);
+      font-size: clamp(1.1rem, 1.9vw, 1.5rem);
       font-weight: 900;
       color: var(--primary-dark);
       margin: 0;
@@ -236,7 +258,7 @@
     }
 
     .prompt-banner {
-      font-size: clamp(1.1rem, 2.1vw, 1.45rem);
+      font-size: clamp(1.05rem, 2vw, 1.4rem);
       font-weight: 900;
       color: #1e293b;
       background: #fef9c3;
@@ -244,7 +266,7 @@
       padding: 10px 22px;
       border-radius: 24px;
       margin: 10px 0;
-      max-width: 920px;
+      max-width: 940px;
       line-height: 1.35;
     }
 
@@ -254,9 +276,9 @@
       background: #fffbeb;
       border: 4px solid #fbbf24;
       border-radius: 24px;
-      padding: 28px 42px 38px;
+      padding: 26px 40px 36px;
       margin: 10px 0;
-      min-width: min(360px, 92%);
+      min-width: min(370px, 92%);
       display: inline-flex;
       flex-direction: column;
       align-items: center;
@@ -281,12 +303,11 @@
       opacity: 0.8;
     }
 
-    /* Word Display with Fundations Unit 6 Marks (Macron, Breve, Crossed-out Silent e, Scoops, Baseword Underline, Suffix Circle) */
     .word-stage {
       display: flex;
       align-items: baseline;
       justify-content: center;
-      font-size: clamp(2.5rem, 5.8vw, 4.2rem);
+      font-size: clamp(2.4rem, 5.4vw, 4rem);
       font-weight: 900;
       letter-spacing: 2px;
       position: relative;
@@ -299,12 +320,10 @@
       position: relative;
       padding: 0 7px;
       color: #1e293b;
-      transition: all 0.25s;
       display: inline-flex;
       align-items: baseline;
     }
 
-    /* Syllable Scoop */
     .syllable-part.scooped::after {
       content: "";
       position: absolute;
@@ -358,7 +377,6 @@
       white-space: nowrap;
     }
 
-    /* Macron over long vowel */
     .macron {
       position: relative;
       display: inline-block;
@@ -374,10 +392,8 @@
       height: 6px;
       background: var(--primary);
       border-radius: 4px;
-      animation: popMark 0.3s ease-out;
     }
 
-    /* Breve over short vowel */
     .breve {
       position: relative;
       display: inline-block;
@@ -395,10 +411,8 @@
       border-left: 4px solid var(--accent);
       border-right: 4px solid var(--accent);
       border-radius: 0 0 14px 14px;
-      animation: popMark 0.3s ease-out;
     }
 
-    /* Crossed-out silent e */
     .silent-e {
       position: relative;
       display: inline-block;
@@ -415,21 +429,18 @@
       background: var(--coral);
       border-radius: 4px;
       transform: rotate(-32deg);
-      animation: popMark 0.3s ease-out;
     }
 
-    /* Digraph underline */
     .digraph {
       border-bottom: 5px solid #f59e0b;
       padding-bottom: 1px;
     }
 
-    @keyframes popMark {
-      0% { transform: scale(0.3) rotate(0deg); opacity: 0; }
-      100% { opacity: 1; }
+    .blend {
+      border-bottom: 5px dotted #7c3aed;
+      padding-bottom: 1px;
     }
 
-    /* Baseword Underline */
     .baseword-part {
       position: relative;
       padding: 0 6px;
@@ -447,7 +458,6 @@
       height: 6px;
       background: var(--accent);
       border-radius: 4px;
-      animation: drawScoop 0.35s ease-out;
     }
 
     .baseword-part.underlined.tag-ve::before {
@@ -481,12 +491,6 @@
       border-color: var(--pink);
       background: #fce7f3;
       color: var(--pink-dark);
-      animation: popCircle 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
-    }
-
-    @keyframes popCircle {
-      0% { transform: scale(0.5); }
-      100% { transform: scale(1); }
     }
 
     /* Choices & Buttons */
@@ -503,8 +507,8 @@
       background: #f0fdfa;
       border: 4px solid var(--primary);
       border-radius: 22px;
-      padding: 12px 22px;
-      font-size: clamp(1.15rem, 2.2vw, 1.55rem);
+      padding: 11px 20px;
+      font-size: clamp(1rem, 1.9vw, 1.38rem);
       font-weight: 900;
       color: var(--primary-dark);
       cursor: pointer;
@@ -549,7 +553,7 @@
       border: 3px solid var(--amber);
       border-radius: 50px;
       padding: 8px 18px;
-      font-size: 1.05rem;
+      font-size: 1.02rem;
       font-weight: 900;
       color: #b45309;
       cursor: pointer;
@@ -569,8 +573,8 @@
       background: #e0f2fe;
       border: 3px solid var(--accent);
       border-radius: 50px;
-      padding: 8px 18px;
-      font-size: 1rem;
+      padding: 8px 16px;
+      font-size: 0.96rem;
       font-weight: 900;
       color: var(--accent-dark);
       cursor: pointer;
@@ -581,9 +585,23 @@
       margin-top: 6px;
     }
 
-    .hint-btn:active {
-      transform: translateY(3px);
-      box-shadow: 0 1px 0 var(--accent-dark);
+    .mode-switch-btn {
+      background: #ffedd5;
+      border: 3px solid #f97316;
+      border-radius: 50px;
+      padding: 7px 16px;
+      font-size: 0.94rem;
+      font-weight: 900;
+      color: #c2410c;
+      cursor: pointer;
+      box-shadow: 0 4px 0 #ea580c;
+    }
+
+    .mode-switch-btn.hard-on {
+      background: #ea580c;
+      color: #ffffff;
+      border-color: #9a3412;
+      box-shadow: 0 4px 0 #7c2d12;
     }
 
     .next-btn {
@@ -592,36 +610,41 @@
       border: 4px solid #dcfce7;
       border-radius: 50px;
       padding: 12px 34px;
-      font-size: 1.35rem;
+      font-size: 1.3rem;
       font-weight: 900;
       cursor: pointer;
       box-shadow: 0 6px 0 var(--green-dark);
       margin-top: 8px;
     }
 
-    /* Rule Poster Banner */
-    .rule-pills {
+    /* Dictation Text Input (Hard Mode & Practice Test) */
+    .dictation-form {
       display: flex;
       flex-wrap: wrap;
-      gap: 10px;
       justify-content: center;
-      margin: 6px 0;
+      align-items: center;
+      gap: 12px;
+      margin: 14px 0;
     }
 
-    .rule-pill {
-      background: #f8fafc;
-      border: 3px solid #94a3b8;
-      border-radius: 18px;
-      padding: 8px 14px;
-      font-size: 0.92rem;
-      font-weight: bold;
-      color: #334155;
-      max-width: 340px;
-    }
-
-    .rule-pill strong {
+    .dictation-input {
+      font-size: clamp(1.6rem, 3.2vw, 2.3rem);
+      font-weight: 900;
+      letter-spacing: 3px;
+      text-align: center;
+      padding: 10px 18px;
+      width: min(340px, 85vw);
+      border: 4px solid var(--primary);
+      border-radius: 20px;
       color: var(--primary-dark);
-      font-size: 1.08rem;
+      background: #f0fdfa;
+      outline: none;
+    }
+
+    .dictation-input:focus {
+      border-color: var(--amber);
+      background: #fffbeb;
+      box-shadow: 0 0 0 4px #fde68a;
     }
 
     /* Spelling Tiles */
@@ -635,12 +658,12 @@
     }
 
     .spell-slot {
-      width: 54px;
-      height: 62px;
+      width: 52px;
+      height: 60px;
       border-bottom: 5px solid #1e293b;
       background: #fff;
       border-radius: 12px 12px 0 0;
-      font-size: 2rem;
+      font-size: 1.95rem;
       font-weight: 900;
       display: flex;
       align-items: center;
@@ -656,12 +679,12 @@
     }
 
     .letter-tile {
-      width: 56px;
-      height: 62px;
+      width: 54px;
+      height: 60px;
       background: #fef08a;
       border: 3px solid #ca8a04;
       border-radius: 14px;
-      font-size: 1.9rem;
+      font-size: 1.85rem;
       font-weight: 900;
       color: #713f12;
       cursor: pointer;
@@ -682,7 +705,19 @@
       transform: translateY(4px);
     }
 
-    /* Quick Word Jump Strip */
+    .decoy-badge {
+      font-size: 0.85rem;
+      font-weight: 900;
+      color: #c2410c;
+      background: #ffedd5;
+      border: 2px solid #fdba74;
+      border-radius: 12px;
+      padding: 3px 10px;
+      display: inline-block;
+      margin-bottom: 4px;
+    }
+
+    /* Quick Jump Strip */
     .jump-strip {
       display: flex;
       flex-wrap: wrap;
@@ -699,7 +734,7 @@
       border: 2px solid #cbd5e1;
       border-radius: 14px;
       padding: 4px 11px;
-      font-size: 0.85rem;
+      font-size: 0.84rem;
       font-weight: 800;
       color: #475569;
       cursor: pointer;
@@ -715,6 +750,42 @@
       background: #dcfce7;
       border-color: var(--green);
       color: var(--green-dark);
+    }
+
+    /* Report Card for Mini Practice Test */
+    .report-list {
+      width: 100%;
+      max-width: 780px;
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin: 12px 0;
+    }
+
+    .report-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 10px 14px;
+      border-radius: 14px;
+      border: 2px solid #cbd5e1;
+      font-weight: bold;
+      font-size: 0.96rem;
+    }
+
+    .report-row.pass {
+      background: #f0fdf4;
+      border-color: #86efac;
+      color: #166534;
+    }
+
+    .report-row.miss {
+      background: #fef2f2;
+      border-color: #fca5a5;
+      color: #991b1b;
     }
 
     /* Reference Poster / Study Sheet Cards */
@@ -738,9 +809,6 @@
       margin: 0 0 8px;
       font-size: 1.15rem;
       color: var(--primary-dark);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
     }
 
     .sound-card-btn {
@@ -789,7 +857,7 @@
 
     .feedback-msg {
       min-height: 32px;
-      font-size: 1.15rem;
+      font-size: 1.12rem;
       font-weight: 900;
       color: var(--green-dark);
       margin: 6px 0;
@@ -808,29 +876,33 @@
     <div class="brand">
       <div class="owl-mascot" title="Echo the Owl!">🦉</div>
       <div>
-        <h1>Fundations Unit 6 Adventure!</h1>
-        <p>Long Vowels (a-e, e-e, i-e, o-e, u-e), Sounds (ive, s, z), 10 Review Words & 6 Trick Words • Test 12/11</p>
+        <h1>Fundations Unit 6 Adventure — Challenge Edition! 🔥</h1>
+        <p>Multi-Step Mark-Up, Ear-Only Sounds Lab, Decoy-Tile &amp; Blank Dictation, and a Graded 12/11 Practice Test!</p>
       </div>
     </div>
     <div class="score-bar">
       <a class="sound-btn" href="../index.html">🏠 Arcade Menu</a>
-      <div class="star-pill">⭐ <span id="star-count">0</span> Stars</div>
+      <div class="streak-pill">🔥 Streak: <span id="streak-count">0</span></div>
+      <div class="star-pill">⭐ <span id="star-count">0</span></div>
       <button class="sound-btn" id="voice-toggle">🔊 Voice On</button>
     </div>
   </header>
 
   <nav class="mode-tabs">
     <button class="tab-btn active" data-mode="wordlist">
-      1️⃣ Word List Mark-Up <span class="tab-badge" id="badge-wordlist">0/10</span>
+      1️⃣ Word Mark-Up <span class="tab-badge" id="badge-wordlist">0/10</span>
     </button>
     <button class="tab-btn" data-mode="sounds">
-      2️⃣ Unit 6 Sounds Lab <span class="tab-badge" id="badge-sounds">0/10</span>
+      2️⃣ Ear-Only Sounds <span class="tab-badge" id="badge-sounds">0/14</span>
     </button>
     <button class="tab-btn" data-mode="spellwords">
-      3️⃣ Spell the Words! <span class="tab-badge" id="badge-spellwords">0/10</span>
+      3️⃣ Spell 10 Words <span class="tab-badge" id="badge-spellwords">0/10</span>
     </button>
     <button class="tab-btn" data-mode="trick">
-      4️⃣ Trick Words Test <span class="tab-badge" id="badge-trick">0/6</span>
+      4️⃣ Trick Words <span class="tab-badge" id="badge-trick">0/6</span>
+    </button>
+    <button class="tab-btn exam-tab" data-mode="exam">
+      🏆 12/11 Practice Test <span class="tab-badge" id="badge-exam">0/10</span>
     </button>
     <button class="tab-btn" data-mode="chart">
       📖 Study Sheet
@@ -843,246 +915,350 @@
 
   <script>
     // =========================================================================
-    // WORKSHEET SOURCE DATA (From Fundations Unit 6 Word List Review — Test 12/11)
-    // Sounds: ive, s, z, long vowel sounds (a-e, e-e, i-e, o-e, u-e)
-    // Words:  1. poke  2. maze  3. olive  4. athlete  5. lateness
-    //         6. cake  7. globe 8. shake  9. bite    10. careless
-    // Trick:  1. house 2. right 3. place  4. together 5. only  6. move
+    // WORKSHEET SOURCE DATA (Fundations Unit 6 Word List Review — Test 12/11)
     // =========================================================================
-
-    const VE_PATTERNS = ['a-e', 'e-e', 'i-e', 'o-e', 'u-e'];
-    const SUFFIX_CHOICES = ['ness', 'less', 'ful', 's', 'ed', 'ing'];
+    const STRUCTURE_OPTIONS = [
+      '1-syllable v-e',
+      '2-syllable (c + v-e)',
+      '2-syllable (c + v-e exception)',
+      'v-e Baseword + Suffix'
+    ];
 
     const unit6Words = [
       {
         word: 'poke',
-        type: 've',
-        pattern: 'o-e',
+        structure: '1-syllable v-e',
+        step2Prompt: 'Step 2: How do we mark up <strong>"poke"</strong>?',
+        step2Correct: 'Long o (o-e) + cross out silent e',
+        step2Choices: [
+          'Long o (o-e) + cross out silent e',
+          'Short o (closed syllable)',
+          'Long a (a-e) + cross out silent e',
+          'v-e exception (short o)'
+        ],
         markedHTML: `<span class="syllable-part scooped tag-ve">p<span class="macron">o</span>k<span class="silent-e">e</span></span>`,
+        decoys: ['c', 'a', 'i', 'u'],
         sentence: 'Do not poke the sleeping bear!',
-        hint: 'Listen for the long O saying its name: p-ō-k-e (o-e)!',
+        hint: 'Long O (o-e) with "k" before the silent "e"!',
         tag: 'o-e',
-        note: 'v-e syllable! Silent "e" jumps over "k" to make "o" say its name (ō)!'
+        note: '1-syllable v-e! Put a macron over long "o" (ō) and cross out the silent "e"!'
       },
       {
         word: 'maze',
-        type: 've',
-        pattern: 'a-e',
+        structure: '1-syllable v-e',
+        step2Prompt: 'Step 2: Which sound & spelling details match <strong>"maze"</strong>?',
+        step2Correct: 'Long a (a-e) + /z/ spelled with z',
+        step2Choices: [
+          'Long a (a-e) + /z/ spelled with z',
+          'Long a (a-e) + /z/ spelled with s',
+          'Short a (closed) + /z/ spelled with z',
+          'Long i (i-e) + /z/ spelled with z'
+        ],
         markedHTML: `<span class="syllable-part scooped tag-ve">m<span class="macron">a</span>z<span class="silent-e">e</span></span>`,
+        decoys: ['s', 'i', 'y', 'c'],
         sentence: 'We found our way out of the corn maze.',
-        hint: 'Long A (a-e) with the /z/ sound spelled with "z"!',
+        hint: 'Long A (a-e), and the /z/ sound uses the letter "z"!',
         tag: 'a-e + z',
-        note: 'v-e syllable! Long "a" (ā) + /z/ sound spelled with "z", and silent "e" crossed out!'
+        note: '1-syllable v-e! Long "a" (ā) + /z/ spelled with "z", and silent "e" crossed out!'
       },
       {
         word: 'olive',
-        type: 'exception',
-        correctSplit: 'ol-ive',
-        distractorSplits: ['ol-ive', 'o-live', 'oli-ve'],
+        structure: '2-syllable (c + v-e exception)',
+        step2Prompt: 'Step 2: Split <strong>"olive"</strong> cleanly AND check the "-ive" sound!',
+        step2Correct: 'ol-ive (closed "ol" + short ĭ exception "-ive")',
+        step2Choices: [
+          'ol-ive (closed "ol" + short ĭ exception "-ive")',
+          'o-live (open "o" + long ī "live")',
+          'ol-ive (closed "ol" + long ī "ive")',
+          'oli-ve (2 closed syllables)'
+        ],
         markedHTML: `<span class="syllable-part scooped tag-c"><span class="breve">o</span>l</span><span class="syllable-part scooped tag-ve-ex"><span class="breve">i</span>v<span class="silent-e">e</span></span>`,
+        decoys: ['a', 'u', 'f', 'l'],
         sentence: 'Would you like a green olive on your pizza?',
-        hint: '2 syllables (ol-ive). Remember: "-ive" is a v-e EXCEPTION — the "i" stays short (/ĭv/)!',
+        hint: '2 syllables: "ol" + the "-ive" v-e exception!',
         tag: 'ive ex',
-        note: '2 syllables: closed "ol" + v-e EXCEPTION "ive" (short ĭ because English words don\'t end in v)!'
+        note: '2 syllables: closed "ol" + v-e EXCEPTION "ive" (short ĭ because English words never end in v)!'
       },
       {
         word: 'athlete',
-        type: 'two_syl_ve',
-        correctSplit: 'ath-lete',
-        distractorSplits: ['ath-lete', 'a-thlete', 'athl-ete'],
-        pattern: 'e-e',
+        structure: '2-syllable (c + v-e)',
+        step2Prompt: 'Step 2: How do we scoop and mark <strong>"athlete"</strong>?',
+        step2Correct: 'ath (closed, digraph th) + lete (v-e, long e-e)',
+        step2Choices: [
+          'ath (closed, digraph th) + lete (v-e, long e-e)',
+          'a (open) + thlete (v-e, long e-e)',
+          'ath (closed) + lete (closed, short e)',
+          'athl (closed) + ete (v-e exception)'
+        ],
         markedHTML: `<span class="syllable-part scooped tag-c"><span class="breve">a</span><span class="digraph">th</span></span><span class="syllable-part scooped tag-ve">l<span class="macron">e</span>t<span class="silent-e">e</span></span>`,
+        decoys: ['i', 'a', 'd', 's'],
         sentence: 'The fast athlete won a gold medal.',
-        hint: '2 syllables: closed "ath" (with digraph th) + v-e "lete" (long e-e)!',
+        hint: 'Scoop "ath" (with digraph th) + "lete" (long e-e)!',
         tag: '2 syl + e-e',
-        note: '2 syllables: closed "ath" (short ă + digraph th) + v-e "lete" (long ē, silent e)!'
+        note: '2 syllables: closed "ath" (underline digraph th) + v-e "lete" (macron on long ē, cross out silent e)!'
       },
       {
         word: 'lateness',
-        type: 'suffix',
-        base: 'late',
-        suffix: 'ness',
-        baseMarkedHTML: `l<span class="macron">a</span>t<span class="silent-e">e</span>`,
+        structure: 'v-e Baseword + Suffix',
+        step2Prompt: 'Step 2: Which spelling rule applies when adding <strong>-ness</strong> to <strong>late</strong>?',
+        step2Correct: 'Keep the silent e before consonant suffix → late + ness',
+        step2Choices: [
+          'Keep the silent e before consonant suffix → late + ness',
+          'Drop the silent e → lat + ness',
+          'Double the t → latte + ness',
+          'Change e to i → lati + ness'
+        ],
+        markedHTML: `<span class="baseword-part underlined tag-ve">l<span class="macron">a</span>t<span class="silent-e">e</span></span><span class="suffix-part circled">ness</span>`,
+        decoys: ['i', 'd', 'r', 'm'],
         sentence: 'The snowstorm caused our lateness to school.',
-        hint: 'Baseword "late" (keeps its silent e!) + suffix "-ness"!',
+        hint: 'Baseword "late" KEEPS its silent e + consonant suffix "-ness" (double s)!',
         tag: 'v-e + -ness',
-        note: 'Underline v-e baseword "late" (keep the silent e before consonant suffix!) and circle "-ness"!'
+        note: 'Underline v-e baseword "late" (keep the silent e before a consonant suffix!) and circle "-ness"!'
       },
       {
         word: 'cake',
-        type: 've',
-        pattern: 'a-e',
+        structure: '1-syllable v-e',
+        step2Prompt: 'Step 2: How does silent "e" change the vowel in <strong>"cake"</strong>?',
+        step2Correct: 'Makes long a (a-e) say its name /ā/',
+        step2Choices: [
+          'Makes long a (a-e) say its name /ā/',
+          'Keeps short a (/ă/) like in "cat"',
+          'Makes a v-e exception',
+          'Makes the c say /s/'
+        ],
         markedHTML: `<span class="syllable-part scooped tag-ve">c<span class="macron">a</span>k<span class="silent-e">e</span></span>`,
+        decoys: ['s', 'i', 't', 'o'],
         sentence: 'We sang happy birthday and ate chocolate cake!',
-        hint: 'Listen for the long A saying its name: c-ā-k-e (a-e)!',
+        hint: 'Starts with hard "c", then long A (a-e) with "k"!',
         tag: 'a-e',
-        note: 'v-e syllable! Macron over long "a" (ā) and cross out the silent "e"!'
+        note: '1-syllable v-e! Hard c + macron over long "a" (ā) + cross out the silent "e"!'
       },
       {
         word: 'globe',
-        type: 've',
-        pattern: 'o-e',
-        markedHTML: `<span class="syllable-part scooped tag-ve">gl<span class="macron">o</span>b<span class="silent-e">e</span></span>`,
+        structure: '1-syllable v-e',
+        step2Prompt: 'Step 2: Spot BOTH features inside <strong>"globe"</strong>!',
+        step2Correct: 'Consonant blend "gl" + long o (o-e)',
+        step2Choices: [
+          'Consonant blend "gl" + long o (o-e)',
+          'Digraph "gl" + short o',
+          'Consonant blend "gl" + v-e exception',
+          'Baseword "glob" + suffix "-e"'
+        ],
+        markedHTML: `<span class="syllable-part scooped tag-ve"><span class="blend">gl</span><span class="macron">o</span>b<span class="silent-e">e</span></span>`,
+        decoys: ['d', 'u', 'p', 'a'],
         sentence: 'Spin the globe to find the ocean.',
-        hint: 'Starts with blend "gl", then long O (o-e): gl-ō-b-e!',
-        tag: 'o-e',
-        note: 'v-e syllable! Blend "gl" + long "o" (ō) + silent "e"!'
+        hint: 'Starts with blend "gl", then long O (o-e) with "b"!',
+        tag: 'gl + o-e',
+        note: '1-syllable v-e! Mark blend "g-l", macron over long "o" (ō), cross out silent "e"!'
       },
       {
         word: 'shake',
-        type: 've',
-        pattern: 'a-e',
+        structure: '1-syllable v-e',
+        step2Prompt: 'Step 2: Spot BOTH features inside <strong>"shake"</strong>!',
+        step2Correct: 'Digraph "sh" + long a (a-e)',
+        step2Choices: [
+          'Digraph "sh" + long a (a-e)',
+          'Blend "sh" + short a',
+          'Digraph "ch" + long a (a-e)',
+          'Digraph "sh" + long i (i-e)'
+        ],
         markedHTML: `<span class="syllable-part scooped tag-ve"><span class="digraph">sh</span><span class="macron">a</span>k<span class="silent-e">e</span></span>`,
+        decoys: ['c', 'i', 't', 'o'],
         sentence: 'Give the paint bottle a gentle shake.',
-        hint: 'Starts with digraph "sh", then long A (a-e): sh-ā-k-e!',
+        hint: 'Starts with digraph "sh", then long A (a-e) with "k"!',
         tag: 'sh + a-e',
-        note: 'v-e syllable! Underline digraph "sh", macron over long "a" (ā), cross out silent "e"!'
+        note: '1-syllable v-e! Underline digraph "sh", macron on long "a" (ā), cross out silent "e"!'
       },
       {
         word: 'bite',
-        type: 've',
-        pattern: 'i-e',
+        structure: '1-syllable v-e',
+        step2Prompt: 'Step 2: Compare <strong>"bit"</strong> vs. <strong>"bite"</strong> — what changed?',
+        step2Correct: 'Silent e turned short ĭ (closed) into long ī (v-e)',
+        step2Choices: [
+          'Silent e turned short ĭ (closed) into long ī (v-e)',
+          'Silent e is a suffix (-e)',
+          'Both "bit" and "bite" have a short i',
+          '"bite" is a v-e exception like "olive"'
+        ],
         markedHTML: `<span class="syllable-part scooped tag-ve">b<span class="macron">i</span>t<span class="silent-e">e</span></span>`,
+        decoys: ['d', 'y', 'a', 'k'],
         sentence: 'Take a big bite of that crunchy apple.',
-        hint: 'Listen for the long I saying its name: b-ī-t-e (i-e)!',
+        hint: 'Starts with "b", long I (i-e) with "t"!',
         tag: 'i-e',
-        note: 'v-e syllable! Silent "e" makes "i" say its name (ī)!'
+        note: '1-syllable v-e! Adding silent "e" turns closed "bit" (ĭ) into v-e "bite" (ī)!'
       },
       {
         word: 'careless',
-        type: 'suffix',
-        base: 'care',
-        suffix: 'less',
-        baseMarkedHTML: `c<span class="macron">a</span>r<span class="silent-e">e</span>`,
+        structure: 'v-e Baseword + Suffix',
+        step2Prompt: 'Step 2: Which spelling & mark-up is right for <strong>"careless"</strong>?',
+        step2Correct: 'Keep silent e in baseword "care" + circle suffix "-less"',
+        step2Choices: [
+          'Keep silent e in baseword "care" + circle suffix "-less"',
+          'Drop the e → "car" + "-less"',
+          'Baseword "carel" + suffix "-ess"',
+          '2 closed syllables: car-eless'
+        ],
+        markedHTML: `<span class="baseword-part underlined tag-ve">c<span class="macron">a</span>r<span class="silent-e">e</span></span><span class="suffix-part circled">less</span>`,
+        decoys: ['k', 'i', 'n', 't'],
         sentence: 'Do not be careless with your library book.',
-        hint: 'Baseword "care" (keeps its silent e!) + suffix "-less"!',
+        hint: 'Baseword "care" KEEPS its silent e + consonant suffix "-less" (double s)!',
         tag: 'v-e + -less',
         note: 'Underline v-e baseword "care" (keep the silent e!) and circle suffix "-less"!'
       }
     ];
 
-    // Section 2: Unit 6 Sounds Lab (ive, s, z, a-e, e-e, i-e, o-e, u-e)
+    // Section 2: EAR-ONLY Sounds Lab (14 harder rounds — word spelling stays hidden until answered!)
     const soundsLabItems = [
       {
         word: 'safe',
-        prompt: 'Listen to the LONG VOWEL sound in "safe". How is it written?',
-        display: 's <span style="color:#0d9488;border-bottom:5px dashed #0d9488;padding:0 6px;">?</span> f <span style="color:#0d9488;border-bottom:5px dashed #0d9488;padding:0 6px;">?</span>',
-        answer: 'a-e',
-        choices: ['a-e', 'e-e', 'i-e', 'o-e', 'u-e'],
+        prompt: '🎧 Listen carefully! Which vowel pattern do you hear in this word?',
+        answer: 'a-e (long ā)',
+        choices: ['a-e (long ā)', 'e-e (long ē)', 'i-e (long ī)', 'o-e (long ō)', 'u-e (long ū/oo)', 'Short vowel (closed)'],
         audio: 'word_safe',
         sentAudio: 'sent_safe',
         sentence: 'Keep your bike safe inside the garage.',
-        explain: 'a-consonant-e, safe, /ā/! Long A says its name.'
+        explain: '"safe" has long A → a-e!'
+      },
+      {
+        word: 'bit',
+        prompt: '🎧 TRAP CHECK! Listen closely — is this word a SHORT vowel or a LONG v-e vowel?',
+        answer: 'Short vowel (closed)',
+        choices: ['Short vowel (closed)', 'i-e (long ī)', 'ive (exception)', 'e-e (long ē)'],
+        audio: 'word_bit',
+        sentAudio: 'sent_bit',
+        sentence: 'I had a tiny bit of soup.',
+        explain: '"bit" has NO silent e — it is a closed syllable with short /ĭ/! ("bite" has long i-e.)'
       },
       {
         word: 'olive',
-        prompt: 'Listen to the ending sound /ĭv/ in "olive". Which Unit 6 sound is it?',
-        display: 'ol + <span style="color:#db2777;border-bottom:5px dashed #db2777;padding:0 8px;">?</span>',
-        answer: 'ive',
-        choices: ['ive', 'i-e (long i)', 's', 'z'],
+        prompt: '🎧 Listen to the ending syllable! Is it a regular long i-e or a v-e exception?',
+        answer: 'ive (v-e exception)',
+        choices: ['ive (v-e exception)', 'i-e (long ī)', 'e-e (long ē)', 'Short vowel (closed)'],
         audio: 'word_olive',
         sentAudio: 'sent_olive',
         sentence: 'Would you like a green olive on your pizza?',
-        explain: 'i-v-e, olive, /ĭv/! It is a v-e exception where the "i" stays short!'
-      },
-      {
-        word: 'Pete',
-        prompt: 'Listen to the LONG VOWEL sound in "Pete" (just like "athlete"). How is it written?',
-        display: 'P <span style="color:#0d9488;border-bottom:5px dashed #0d9488;padding:0 6px;">?</span> t <span style="color:#0d9488;border-bottom:5px dashed #0d9488;padding:0 6px;">?</span>',
-        answer: 'e-e',
-        choices: ['a-e', 'e-e', 'i-e', 'o-e', 'u-e'],
-        audio: 'word_pete',
-        sentAudio: 'sent_pete',
-        sentence: 'My friend Pete likes to ride his bike.',
-        explain: 'e-consonant-e, Pete, /ē/! Long E says its name.'
-      },
-      {
-        word: 'pine',
-        prompt: 'Listen to the LONG VOWEL sound in "pine" (just like "bite"). How is it written?',
-        display: 'p <span style="color:#0d9488;border-bottom:5px dashed #0d9488;padding:0 6px;">?</span> n <span style="color:#0d9488;border-bottom:5px dashed #0d9488;padding:0 6px;">?</span>',
-        answer: 'i-e',
-        choices: ['a-e', 'e-e', 'i-e', 'o-e', 'u-e'],
-        audio: 'word_pine',
-        sentAudio: 'sent_pine',
-        sentence: 'Tall pine trees stay green all winter.',
-        explain: 'i-consonant-e, pine, /ī/! Long I says its name.'
-      },
-      {
-        word: 'home',
-        prompt: 'Listen to the LONG VOWEL sound in "home" (just like "poke" & "globe"). How is it written?',
-        display: 'h <span style="color:#0d9488;border-bottom:5px dashed #0d9488;padding:0 6px;">?</span> m <span style="color:#0d9488;border-bottom:5px dashed #0d9488;padding:0 6px;">?</span>',
-        answer: 'o-e',
-        choices: ['a-e', 'e-e', 'i-e', 'o-e', 'u-e'],
-        audio: 'word_home',
-        sentAudio: 'sent_home',
-        sentence: 'It feels great to be cozy at home.',
-        explain: 'o-consonant-e, home, /ō/! Long O says its name.'
-      },
-      {
-        word: 'mule',
-        prompt: 'Listen to the LONG VOWEL sound in "mule". How is it written?',
-        display: 'm <span style="color:#0d9488;border-bottom:5px dashed #0d9488;padding:0 6px;">?</span> l <span style="color:#0d9488;border-bottom:5px dashed #0d9488;padding:0 6px;">?</span>',
-        answer: 'u-e',
-        choices: ['a-e', 'e-e', 'i-e', 'o-e', 'u-e'],
-        audio: 'word_mule',
-        sentAudio: 'sent_mule',
-        sentence: 'The strong mule carried bags up the hill.',
-        explain: 'u-consonant-e, mule, /ū/! (And u-e can also say /oo/ like in "rule"!)'
+        explain: '"olive" ends in "-ive", the Unit 6 v-e exception where "i" stays short /ĭv/!'
       },
       {
         word: 'rose',
-        prompt: 'Listen closely to the /z/ sound between two vowels in "rose". Which letter makes the /z/ sound here?',
-        display: 'ro<span style="color:#0284c7;border-bottom:5px dashed #0284c7;padding:0 6px;">?</span>e',
-        answer: 's (says /z/)',
-        choices: ['s (says /z/)', 'z', 'ive'],
+        prompt: '🎧 Listen to the /z/ sound in this word! How is /z/ spelled here?',
+        answer: 's saying /z/',
+        choices: ['s saying /z/', 'z saying /z/', 's saying /s/', 'ive (v-e exception)'],
         audio: 'word_rose',
         sentAudio: 'sent_rose',
         sentence: 'She picked a pink rose from the garden.',
-        explain: 'In Unit 6, "s" can say /z/ between two vowels (like rose, nose, wise) or at the end of a word (bugs)!'
+        explain: '"rose" is spelled r-o-s-e! Between two vowels, "s" often says /z/!'
       },
       {
         word: 'maze',
-        prompt: 'Listen to the /z/ sound in your review word "maze". Which letter spells /z/ in "maze"?',
-        display: 'ma<span style="color:#0284c7;border-bottom:5px dashed #0284c7;padding:0 6px;">?</span>e',
-        answer: 'z',
-        choices: ['z', 's (says /z/)', 'ive'],
+        prompt: '🎧 Listen to the /z/ sound in your review word! How is /z/ spelled here?',
+        answer: 'z saying /z/',
+        choices: ['z saying /z/', 's saying /z/', 's saying /s/', 'ive (v-e exception)'],
         audio: 'word_maze',
         sentAudio: 'sent_maze',
         sentence: 'We found our way out of the corn maze.',
-        explain: 'Awesome! "maze" is spelled m-a-z-e with the letter "z"!'
+        explain: '"maze" is spelled m-a-z-e — with the letter "z"!'
       },
       {
-        word: 'give',
-        prompt: 'Listen to "give". Does it have a long I, or the short /ĭv/ exception?',
-        display: 'g + <span style="color:#db2777;border-bottom:5px dashed #db2777;padding:0 8px;">?</span>',
-        answer: 'ive (short i exception)',
-        choices: ['ive (short i exception)', 'i-e (long i)'],
-        audio: 'word_give',
-        sentAudio: 'sent_give',
-        sentence: 'Please give your friend a turn on the swing.',
-        explain: 'Just like "olive", "give" uses the -ive v-e exception so the "i" says short /ĭ/!'
+        word: 'Pete',
+        prompt: '🎧 Listen to the vowel sound! Which long vowel spelling matches?',
+        answer: 'e-e (long ē)',
+        choices: ['a-e (long ā)', 'e-e (long ē)', 'i-e (long ī)', 'o-e (long ō)', 'u-e (long ū/oo)', 'Short vowel (closed)'],
+        audio: 'word_pete',
+        sentAudio: 'sent_pete',
+        sentence: 'My friend Pete likes to ride his bike.',
+        explain: '"Pete" (just like "athlete") uses e-e for long E!'
+      },
+      {
+        word: 'cap',
+        prompt: '🎧 TRAP CHECK! Listen closely — does this word have a silent "e" or a short vowel?',
+        answer: 'Short vowel (closed)',
+        choices: ['Short vowel (closed)', 'a-e (long ā)', 'o-e (long ō)', 'u-e (long ū/oo)'],
+        audio: 'word_cap',
+        sentAudio: 'sent_cap',
+        sentence: 'Put your cap on before going outside.',
+        explain: '"cap" is closed with short /ă/! Adding silent e would turn it into "cape"!'
+      },
+      {
+        word: 'hive',
+        prompt: '🎧 TRICKY ONE! Listen to "hive" — is it the short "-ive" exception, or a REAL long i-e?',
+        answer: 'i-e (long ī)',
+        choices: ['i-e (long ī)', 'ive (v-e exception)', 'e-e (long ē)', 'Short vowel (closed)'],
+        audio: 'word_hive',
+        sentAudio: 'sent_hive',
+        sentence: 'The honeybees buzzed around the hive.',
+        explain: 'Great ear! "hive" says long /ī/ (regular v-e), unlike "olive" and "give"!'
+      },
+      {
+        word: 'active',
+        prompt: '🎧 Listen to the ending of this 2-syllable word! What is the ending sound?',
+        answer: 'ive (v-e exception)',
+        choices: ['ive (v-e exception)', 'i-e (long ī)', 'a-e (long ā)', 's saying /z/'],
+        audio: 'word_active',
+        sentAudio: 'sent_active',
+        sentence: 'Playing soccer keeps us healthy and active.',
+        explain: '"active" (ac-tive) ends with the short /ĭv/ v-e exception, just like "olive"!'
+      },
+      {
+        word: 'cub',
+        prompt: '🎧 TRAP CHECK! Listen closely — short vowel or long u-e?',
+        answer: 'Short vowel (closed)',
+        choices: ['Short vowel (closed)', 'u-e (long ū/oo)', 'o-e (long ō)', 'a-e (long ā)'],
+        audio: 'word_cub',
+        sentAudio: 'sent_cub',
+        sentence: 'The bear cub played near the river.',
+        explain: '"cub" has short /ŭ/ (closed)! Adding silent e makes "cube" (u-e)!'
+      },
+      {
+        word: 'cube',
+        prompt: '🎧 Listen now! Which long vowel pattern is in this word?',
+        answer: 'u-e (long ū/oo)',
+        choices: ['a-e (long ā)', 'e-e (long ē)', 'i-e (long ī)', 'o-e (long ō)', 'u-e (long ū/oo)', 'Short vowel (closed)'],
+        audio: 'word_cube',
+        sentAudio: 'sent_cube',
+        sentence: 'Drop an ice cube into the glass.',
+        explain: '"cube" has long U → u-e!'
+      },
+      {
+        word: 'nose',
+        prompt: '🎧 Listen to the /z/ sound in "nose"! Which letter makes /z/?',
+        answer: 's saying /z/',
+        choices: ['s saying /z/', 'z saying /z/', 's saying /s/', 'o-e + z'],
+        audio: 'word_nose',
+        sentAudio: 'sent_nose',
+        sentence: 'The snowman has a bright orange carrot nose.',
+        explain: '"nose" is spelled n-o-s-e! "s" says /z/ between two vowels!'
       },
       {
         word: 'rule',
-        prompt: 'Listen to the /oo/ long U sound in "rule". How is it written?',
-        display: 'r <span style="color:#0d9488;border-bottom:5px dashed #0d9488;padding:0 6px;">?</span> l <span style="color:#0d9488;border-bottom:5px dashed #0d9488;padding:0 6px;">?</span>',
-        answer: 'u-e',
-        choices: ['a-e', 'e-e', 'i-e', 'o-e', 'u-e'],
+        prompt: '🎧 Listen to the /oo/ vowel sound! Which Unit 6 spelling makes this sound?',
+        answer: 'u-e (long ū/oo)',
+        choices: ['a-e (long ā)', 'e-e (long ē)', 'i-e (long ī)', 'o-e (long ō)', 'u-e (long ū/oo)', 'Short vowel (closed)'],
         audio: 'word_rule',
         sentAudio: 'sent_rule',
         sentence: 'One important rule is to be kind.',
-        explain: 'u-consonant-e, rule, /oo/! Remember u-e has two long sounds: /ū/ (mule) and /oo/ (rule).'
+        explain: '"rule" uses u-e! Remember u-e makes two long sounds: /ū/ (mule) and /oo/ (rule)!'
+      },
+      {
+        word: 'snake',
+        prompt: '🎧 Listen to the "s" at the start of "snake"! Does "s" say /s/ or /z/?',
+        answer: 's saying /s/',
+        choices: ['s saying /s/', 's saying /z/', 'z saying /z/', 'ive (v-e exception)'],
+        audio: 'word_snake',
+        sentAudio: 'sent_snake',
+        sentence: 'The green snake slithered through the grass.',
+        explain: 'At the beginning of "snake", "s" says /s/ — plus "snake" has long a-e!'
       }
     ];
 
-    // Section 4: The 6 Trick Words on the Unit 6 worksheet
+    // Section 4: 6 Trick Words (with tricky decoys!)
     const trickWordsList = [
-      { word: 'house',    sentence: 'Our house has a bright red front door.' },
-      { word: 'right',    sentence: 'Turn right at the corner to reach the park.' },
-      { word: 'place',    sentence: 'Please put your backpack in its place.' },
-      { word: 'together', sentence: 'We love reading books together at bedtime.' },
-      { word: 'only',     sentence: 'There is only one cookie left on the plate.' },
-      { word: 'move',     sentence: 'Help me move this heavy box to the table.' }
+      { word: 'house',    decoys: ['w', 'c', 'a', 'z'], sentence: 'Our house has a bright red front door.', hint: 'Starts with h-o-u and ends with s-e!' },
+      { word: 'right',    decoys: ['w', 'e', 'd', 'y'], sentence: 'Turn right at the corner to reach the park.', hint: 'Has silent "g-h" in the middle before "t"!' },
+      { word: 'place',    decoys: ['s', 'k', 'i', 'b'], sentence: 'Please put your backpack in its place.', hint: 'Uses soft "c" (not s!) before the silent "e"!' },
+      { word: 'together', decoys: ['a', 'u', 'd', 'i'], sentence: 'We love reading books together at bedtime.', hint: 'Think of 3 small parts: to + get + her!' },
+      { word: 'only',     decoys: ['e', 'i', 'w', 'a'], sentence: 'There is only one cookie left on the plate.', hint: '4 letters: o-n-l-y!' },
+      { word: 'move',     decoys: ['u', 'o', 'w', 'f'], sentence: 'Help me move this heavy box to the table.', hint: 'Uses "o" (not oo!) + v-e: m-o-v-e!' }
     ];
 
     // =========================================================================
@@ -1090,27 +1266,38 @@
     // =========================================================================
     let currentMode = 'wordlist';
     let stars = 0;
+    let streak = 0;
     let voiceEnabled = true;
 
     let wlIdx = 0;
-    let wlStep = 'STEP1'; // 'STEP1' -> ('STEP2') -> 'DONE'
+    let wlStep = 'STEP1'; // 'STEP1' (structure) -> 'STEP2' (feature/rule) -> 'DONE'
     let wlCompleted = new Set();
 
     let sndIdx = 0;
     let sndCompleted = new Set();
+    let sndRevealed = false;
 
     let spellIdx = 0;
     let spellTyped = [];
     let spellShuffled = [];
     let spellCompleted = new Set();
+    let spellBlankMode = false; // true = Type From Memory (no tiles!)
 
     let trickIdx = 0;
     let trickTyped = [];
     let trickShuffled = [];
     let trickCompleted = new Set();
+    let trickBlankMode = false;
+
+    // Exam state (Tab 5: 10-question simulated 12/11 test)
+    let examQuestions = [];
+    let examIdx = 0;
+    let examResults = [];
+    let examFinished = false;
 
     const stageEl = document.getElementById('game-stage');
     const starCountEl = document.getElementById('star-count');
+    const streakCountEl = document.getElementById('streak-count');
     const voiceToggleBtn = document.getElementById('voice-toggle');
 
     let audioCtx = null;
@@ -1178,10 +1365,17 @@
       } catch (e) {}
     }
 
-    function awardStars(amount = 1) {
+    function recordHit(amount = 1) {
       stars += amount;
+      streak += 1;
       starCountEl.textContent = stars;
+      streakCountEl.textContent = streak;
       updateBadges();
+    }
+
+    function recordMiss() {
+      streak = 0;
+      streakCountEl.textContent = streak;
     }
 
     function updateBadges() {
@@ -1189,23 +1383,26 @@
       document.getElementById('badge-sounds').textContent = `${sndCompleted.size}/${soundsLabItems.length}`;
       document.getElementById('badge-spellwords').textContent = `${spellCompleted.size}/${unit6Words.length}`;
       document.getElementById('badge-trick').textContent = `${trickCompleted.size}/${trickWordsList.length}`;
+      const examScore = examResults.filter(r => r.correct).length;
+      document.getElementById('badge-exam').textContent = `${examScore}/${examQuestions.length || 10}`;
     }
 
-    function shuffleLetters(word) {
-      const arr = word.split('').map((ch, i) => ({ ch, id: i, used: false }));
-      for (let i = arr.length - 1; i > 0; i--) {
+    function shuffleArr(arr) {
+      const a = arr.slice();
+      for (let i = a.length - 1; i > 0; i--) {
         const j = Math.floor(Math.random() * (i + 1));
-        [arr[i], arr[j]] = [arr[j], arr[i]];
+        [a[i], a[j]] = [a[j], a[i]];
       }
-      // Avoid leaving letters in exact unscrambled order for short words
-      if (arr.map(t => t.ch).join('') === word && arr.length > 1) {
-        [arr[0], arr[1]] = [arr[1], arr[0]];
-      }
-      return arr;
+      return a;
+    }
+
+    function buildDecoyTiles(word, decoys = []) {
+      const allChars = word.split('').concat(decoys.slice(0, 4));
+      return shuffleArr(allChars).map((ch, i) => ({ ch, id: i, used: false }));
     }
 
     // =========================================================================
-    // MODE 1: UNIT 6 WORD LIST MARK-UP
+    // MODE 1: MULTI-STEP WORD LIST MARK-UP (Harder!)
     // =========================================================================
     function renderWordListMode() {
       const item = unit6Words[wlIdx];
@@ -1213,79 +1410,23 @@
       let promptHTML = '';
       let choicesHTML = '';
 
-      if (item.type === 've') {
-        if (wlStep === 'STEP1') {
-          wordDisplayHTML = `<span class="syllable-part">${item.word}</span>`;
-          promptHTML = `Listen for the long vowel in <strong>"${item.word}"</strong>! Tap its vowel-consonant-e pattern to mark it up!`;
-          choicesHTML = VE_PATTERNS.map(p =>
-            `<button class="choice-btn" onclick="checkWlPattern(this, '${p}')">${p}</button>`
-          ).join('');
-        } else {
-          wordDisplayHTML = item.markedHTML;
-          promptHTML = `🎉 ${item.note}`;
-          choicesHTML = `<button class="next-btn" onclick="nextWlWord()">Next Word ➡️</button>`;
-        }
-      } else if (item.type === 'exception') {
-        if (wlStep === 'STEP1') {
-          wordDisplayHTML = `<span class="syllable-part">${item.word}</span>`;
-          promptHTML = `Step 1: How do we scoop the 2 syllables in <strong>"${item.word}"</strong>?`;
-          choicesHTML = item.distractorSplits.map(sp =>
-            `<button class="choice-btn" onclick="checkWlSplit(this, '${sp}')">${sp}</button>`
-          ).join('');
-        } else if (wlStep === 'STEP2') {
-          wordDisplayHTML = `<span class="syllable-part scooped tag-c">ol</span><span class="syllable-part">ive</span>`;
-          promptHTML = `Step 2: Listen closely to <strong>"ol-ive"</strong>! Is "-ive" a long i, or a <strong>v-e exception</strong>?`;
-          choicesHTML = `
-            <button class="choice-btn" onclick="checkWlException(this, 'ex')">v-e Exception (short ĭ: /ĭv/)</button>
-            <button class="choice-btn" onclick="checkWlException(this, 'long')">Regular v-e (long ī)</button>
-          `;
-        } else {
-          wordDisplayHTML = item.markedHTML;
-          promptHTML = `🎉 ${item.note}`;
-          choicesHTML = `<button class="next-btn" onclick="nextWlWord()">Next Word ➡️</button>`;
-        }
-      } else if (item.type === 'two_syl_ve') {
-        if (wlStep === 'STEP1') {
-          wordDisplayHTML = `<span class="syllable-part">${item.word}</span>`;
-          promptHTML = `Step 1: Clap and scoop the 2 syllables in <strong>"${item.word}"</strong>!`;
-          choicesHTML = item.distractorSplits.map(sp =>
-            `<button class="choice-btn" onclick="checkWlSplit(this, '${sp}')">${sp}</button>`
-          ).join('');
-        } else if (wlStep === 'STEP2') {
-          wordDisplayHTML = `<span class="syllable-part scooped tag-c"><span class="breve">a</span><span class="digraph">th</span></span><span class="syllable-part">lete</span>`;
-          promptHTML = `Step 2: Great scoop! Now tap the long vowel pattern in the second syllable <strong>"lete"</strong>!`;
-          choicesHTML = VE_PATTERNS.map(p =>
-            `<button class="choice-btn" onclick="checkWlPattern(this, '${p}')">${p}</button>`
-          ).join('');
-        } else {
-          wordDisplayHTML = item.markedHTML;
-          promptHTML = `🎉 ${item.note}`;
-          choicesHTML = `<button class="next-btn" onclick="nextWlWord()">Next Word ➡️</button>`;
-        }
-      } else if (item.type === 'suffix') {
-        const isBaseUnderlined = wlStep === 'STEP2' || wlStep === 'DONE';
-        const isSuffixCircled = wlStep === 'DONE';
-        const baseContent = isSuffixCircled ? item.baseMarkedHTML : item.base;
-
-        wordDisplayHTML = `
-          <span class="baseword-part ${isBaseUnderlined ? 'underlined' : ''} ${isSuffixCircled ? 'tag-ve' : ''}">${baseContent}</span><span class="suffix-part ${isSuffixCircled ? 'circled' : ''}">${item.suffix}</span>
-        `;
-
-        if (wlStep === 'STEP1') {
-          promptHTML = `Step 1: <strong>"${item.word}"</strong> has a suffix! Tap the <strong>BASEWORD</strong> to underline it!`;
-          const opts = Array.from(new Set([item.base, item.word, item.base.slice(0, -1)])).sort();
-          choicesHTML = opts.map(c =>
-            `<button class="choice-btn" onclick="checkWlBase(this, '${c}')">${c}</button>`
-          ).join('');
-        } else if (wlStep === 'STEP2') {
-          promptHTML = `Step 2: Nice underline! Now tap the <strong>SUFFIX</strong> to circle it!`;
-          choicesHTML = SUFFIX_CHOICES.map(s =>
-            `<button class="choice-btn" onclick="checkWlSuffix(this, '${s}')">-${s}</button>`
-          ).join('');
-        } else {
-          promptHTML = `🎉 ${item.note}`;
-          choicesHTML = `<button class="next-btn" onclick="nextWlWord()">Next Word ➡️</button>`;
-        }
+      if (wlStep === 'STEP1') {
+        wordDisplayHTML = `<span class="syllable-part">${item.word}</span>`;
+        promptHTML = `Step 1: Inspect <strong>"${item.word}"</strong> carefully! What kind of Unit 6 word is it?`;
+        choicesHTML = STRUCTURE_OPTIONS.map(opt =>
+          `<button class="choice-btn" onclick="checkWlStructure(this, '${opt.replace(/'/g, "\\'")}')">${opt}</button>`
+        ).join('');
+      } else if (wlStep === 'STEP2') {
+        wordDisplayHTML = `<span class="syllable-part">${item.word}</span>`;
+        promptHTML = item.step2Prompt;
+        const shuffledChoices = shuffleArr(item.step2Choices);
+        choicesHTML = shuffledChoices.map(opt =>
+          `<button class="choice-btn" onclick="checkWlStep2(this, '${opt.replace(/'/g, "\\'")}')">${opt}</button>`
+        ).join('');
+      } else {
+        wordDisplayHTML = item.markedHTML;
+        promptHTML = `🎉 ${item.note}`;
+        choicesHTML = `<button class="next-btn" onclick="nextWlWord()">Next Word ➡️</button>`;
       }
 
       const jumpHTML = unit6Words.map((w, i) => `
@@ -1296,7 +1437,7 @@
 
       stageEl.innerHTML = `
         <div class="progress-header">
-          <h2 class="mode-title">✏️ 1. Unit 6 Word List Mark-Up (Long Vowels, v-e Exception & Suffixes)</h2>
+          <h2 class="mode-title">✏️ 1. Unit 6 Word Mark-Up Challenge (2-Step Mastery)</h2>
           <span class="step-pill">Word ${wlIdx + 1} of ${unit6Words.length}</span>
         </div>
 
@@ -1328,54 +1469,34 @@
       renderWordListMode();
     };
 
-    window.checkWlPattern = function(btn, chosen) {
+    window.checkWlStructure = function(btn, chosen) {
       const item = unit6Words[wlIdx];
-      if (chosen === item.pattern) {
+      if (chosen === item.structure) {
         btn.classList.add('correct');
         playSuccessChord();
-        wlCompleted.add(wlIdx);
-        awardStars(2);
-        playAudioClip(`word_${item.word}`, item.word);
-        setTimeout(() => {
-          wlStep = 'DONE';
-          renderWordListMode();
-        }, 450);
-      } else {
-        btn.classList.add('wrong');
-        playErrorBuzz();
-        const fb = document.getElementById('wl-feedback');
-        fb.className = 'feedback-msg error';
-        fb.textContent = `Listen closely! Which vowel says its own name in "${item.word}"?`;
-        setTimeout(() => btn.classList.remove('wrong'), 450);
-      }
-    };
-
-    window.checkWlSplit = function(btn, chosen) {
-      const item = unit6Words[wlIdx];
-      if (chosen === item.correctSplit) {
-        btn.classList.add('correct');
-        playSuccessChord();
+        recordHit(1);
         setTimeout(() => {
           wlStep = 'STEP2';
           renderWordListMode();
-        }, 450);
+        }, 420);
       } else {
         btn.classList.add('wrong');
         playErrorBuzz();
+        recordMiss();
         const fb = document.getElementById('wl-feedback');
         fb.className = 'feedback-msg error';
-        fb.textContent = `Clap the 2 parts of "${item.word}" and try again!`;
+        fb.textContent = `Clap the syllables in "${item.word}" and check if it has a suffix or an "-ive" exception!`;
         setTimeout(() => btn.classList.remove('wrong'), 450);
       }
     };
 
-    window.checkWlException = function(btn, chosen) {
+    window.checkWlStep2 = function(btn, chosen) {
       const item = unit6Words[wlIdx];
-      if (chosen === 'ex') {
+      if (chosen === item.step2Correct) {
         btn.classList.add('correct');
         playSuccessChord();
         wlCompleted.add(wlIdx);
-        awardStars(2);
+        recordHit(2);
         playAudioClip(`word_${item.word}`, item.word);
         setTimeout(() => {
           wlStep = 'DONE';
@@ -1384,50 +1505,10 @@
       } else {
         btn.classList.add('wrong');
         playErrorBuzz();
+        recordMiss();
         const fb = document.getElementById('wl-feedback');
         fb.className = 'feedback-msg error';
-        fb.textContent = `Listen to "olive" — we don't say "o-līve"! The "-ive" keeps the "i" short!`;
-        setTimeout(() => btn.classList.remove('wrong'), 450);
-      }
-    };
-
-    window.checkWlBase = function(btn, chosen) {
-      const item = unit6Words[wlIdx];
-      if (chosen === item.base) {
-        btn.classList.add('correct');
-        playSuccessChord();
-        setTimeout(() => {
-          wlStep = 'STEP2';
-          renderWordListMode();
-        }, 450);
-      } else {
-        btn.classList.add('wrong');
-        playErrorBuzz();
-        const fb = document.getElementById('wl-feedback');
-        fb.className = 'feedback-msg error';
-        fb.textContent = `Remember: the baseword keeps its silent "e" before a consonant suffix!`;
-        setTimeout(() => btn.classList.remove('wrong'), 450);
-      }
-    };
-
-    window.checkWlSuffix = function(btn, chosen) {
-      const item = unit6Words[wlIdx];
-      if (chosen === item.suffix) {
-        btn.classList.add('correct');
-        playSuccessChord();
-        wlCompleted.add(wlIdx);
-        awardStars(2);
-        playAudioClip(`word_${item.word}`, item.word);
-        setTimeout(() => {
-          wlStep = 'DONE';
-          renderWordListMode();
-        }, 450);
-      } else {
-        btn.classList.add('wrong');
-        playErrorBuzz();
-        const fb = document.getElementById('wl-feedback');
-        fb.className = 'feedback-msg error';
-        fb.textContent = `Look at the ending added onto "${item.base}"!`;
+        fb.textContent = `Not quite! Tap "🔊 Say ${item.word}" and think about the exact Fundations rule!`;
         setTimeout(() => btn.classList.remove('wrong'), 450);
       }
     };
@@ -1440,31 +1521,25 @@
     };
 
     // =========================================================================
-    // MODE 2: UNIT 6 SOUNDS LAB (ive, s, z, a-e, e-e, i-e, o-e, u-e)
+    // MODE 2: EAR-ONLY SOUNDS LAB (14 Rounds — Spelling Hidden Until Answered!)
     // =========================================================================
     function renderSoundsMode() {
       const item = soundsLabItems[sndIdx];
       stageEl.innerHTML = `
         <div class="progress-header">
-          <h2 class="mode-title">🔊 2. Unit 6 Sounds Lab (a-e, e-e, i-e, o-e, u-e, ive, s, z)</h2>
+          <h2 class="mode-title">🔊 2. Ear-Only Sounds Lab (Short vs. Long, -ive, s vs. z)</h2>
           <span class="step-pill">Sound ${sndIdx + 1} of ${soundsLabItems.length}</span>
-        </div>
-
-        <div class="rule-pills">
-          <div class="rule-pill"><strong>Long Vowels:</strong> Say their name → <u>a-e, e-e, i-e, o-e, u-e</u></div>
-          <div class="rule-pill"><strong>-ive Exception:</strong> Says short /ĭv/ (olive, give)</div>
-          <div class="rule-pill"><strong>s & z:</strong> "s" can say /s/ OR /z/ (rose, bugs); "z" says /z/ (maze)</div>
         </div>
 
         <div class="prompt-banner">${item.prompt}</div>
 
         <div class="fundations-lines">
           <div class="word-stage" style="cursor:pointer;" onclick="playAudioClip('${item.audio}', '${item.word}')">
-            <span>${item.display}</span>
+            <span id="snd-word-reveal">${sndRevealed ? item.word : '🎧 ? ? ?'}</span>
           </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;">
             <button class="speak-word-btn" onclick="playAudioClip('${item.audio}', '${item.word}')">
-              🔊 Say Word
+              🔊 Listen to Word
             </button>
             <button class="speak-word-btn" onclick="playAudioClip('${item.sentAudio}', '${item.sentence.replace(/'/g, "\\'")}')">
               🗣️ Hear in Sentence
@@ -1474,7 +1549,7 @@
 
         <div class="choices-grid">
           ${item.choices.map(ch =>
-            `<button class="choice-btn" onclick="checkSoundChoice(this, '${ch}')">${ch}</button>`
+            `<button class="choice-btn" onclick="checkSoundChoice(this, '${ch.replace(/'/g, "\\'")}')">${ch}</button>`
           ).join('')}
         </div>
 
@@ -1487,50 +1562,77 @@
       const fb = document.getElementById('snd-feedback');
       if (chosen === item.answer) {
         btn.classList.add('correct');
+        sndRevealed = true;
+        const rev = document.getElementById('snd-word-reveal');
+        if (rev) rev.textContent = item.word;
         playSuccessChord();
         sndCompleted.add(sndIdx);
-        awardStars(1);
+        recordHit(2);
         fb.className = 'feedback-msg';
         fb.textContent = `✅ Correct! "${item.word}" — ${item.explain}`;
         playAudioClip(item.audio, item.word);
         setTimeout(() => {
           sndIdx = (sndIdx + 1) % soundsLabItems.length;
+          sndRevealed = false;
           if (sndCompleted.size === soundsLabItems.length) burstConfetti();
           renderSoundsMode();
-        }, 1450);
+        }, 1600);
       } else {
         btn.classList.add('wrong');
         playErrorBuzz();
+        recordMiss();
         fb.className = 'feedback-msg error';
-        fb.textContent = `Tap "🔊 Say Word" and listen closely to the sound in "${item.word}"!`;
+        fb.textContent = `Listen again! Tap "🔊 Listen to Word" — does the vowel say its own name, or stay short?`;
         setTimeout(() => btn.classList.remove('wrong'), 450);
       }
     };
 
     // =========================================================================
-    // MODE 3: SPELL THE 10 UNIT 6 REVIEW WORDS (Test Prep!)
+    // MODE 3: SPELL THE 10 REVIEW WORDS (Decoy Tiles + Blank Test Mode!)
     // =========================================================================
     function initSpellWord() {
       const item = unit6Words[spellIdx];
       spellTyped = [];
-      spellShuffled = shuffleLetters(item.word);
+      spellShuffled = buildDecoyTiles(item.word, item.decoys);
     }
 
     function renderSpellWordsMode() {
       const item = unit6Words[spellIdx];
       if (spellShuffled.length === 0) initSpellWord();
 
-      const slotsHTML = item.word.split('').map((_, idx) => {
-        const entry = spellTyped[idx];
-        return `<div class="spell-slot ${entry ? 'filled' : ''}" onclick="removeSpellLetter(${idx})">${entry ? entry.ch : ''}</div>`;
-      }).join('');
-
-      const tilesHTML = spellShuffled.map((tile, idx) =>
-        `<button class="letter-tile ${tile.used ? 'used' : ''}" onclick="tapSpellLetter(${idx})">${tile.ch}</button>`
-      ).join('');
-
       const isComplete = spellTyped.length === item.word.length &&
                          spellTyped.map(t => t.ch).join('') === item.word;
+
+      let interactiveArea = '';
+      if (spellBlankMode) {
+        interactiveArea = isComplete ? `
+          <div class="fundations-lines" style="padding:18px 34px;">
+            <div class="word-stage" style="padding:10px;">${item.markedHTML}</div>
+          </div>
+          <button class="next-btn" onclick="nextSpellWord()">Next Word ➡️</button>
+        ` : `
+          <form class="dictation-form" onsubmit="submitSpellBlank(event)">
+            <input type="text" id="spell-blank-input" class="dictation-input" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="Type word..." autofocus />
+            <button type="submit" class="next-btn" style="margin-top:0;">Check ✅</button>
+          </form>
+        `;
+      } else {
+        const slotsHTML = item.word.split('').map((_, idx) => {
+          const entry = spellTyped[idx];
+          return `<div class="spell-slot ${entry ? 'filled' : ''}" onclick="removeSpellLetter(${idx})">${entry ? entry.ch : ''}</div>`;
+        }).join('');
+
+        const tilesHTML = spellShuffled.map((tile, idx) =>
+          `<button class="letter-tile ${tile.used ? 'used' : ''}" onclick="tapSpellLetter(${idx})">${tile.ch}</button>`
+        ).join('');
+
+        interactiveArea = `
+          <div class="decoy-badge">⚠️ Watch out! 4 extra DECOY letters are mixed into the tiles!</div>
+          <div class="spell-slots">${slotsHTML}</div>
+          <div class="choices-grid">${tilesHTML}</div>
+          ${isComplete ? `<button class="next-btn" onclick="nextSpellWord()">Next Word ➡️</button>` : ''}
+        `;
+      }
 
       const jumpHTML = unit6Words.map((w, i) => `
         <button class="jump-pill ${i === spellIdx ? 'active' : ''} ${spellCompleted.has(i) ? 'done' : ''}" onclick="jumpSpell(${i})">
@@ -1540,13 +1642,17 @@
 
       stageEl.innerHTML = `
         <div class="progress-header">
-          <h2 class="mode-title">🧠 3. Spell the 10 Review Words (Test Practice!)</h2>
-          <span class="step-pill">Word ${spellIdx + 1} of ${unit6Words.length}</span>
+          <h2 class="mode-title">🧠 3. Spell the 10 Review Words (Challenge Mode)</h2>
+          <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+            <button class="mode-switch-btn ${spellBlankMode ? 'hard-on' : ''}" onclick="toggleSpellBlankMode()">
+              ${spellBlankMode ? '🔥 Type-From-Memory: ON' : '🔥 Switch to Type-From-Memory (No Tiles!)'}
+            </button>
+            <span class="step-pill">Word ${spellIdx + 1} of ${unit6Words.length}</span>
+          </div>
         </div>
 
         <div class="prompt-banner">
-          Listen to the word and tap the letters (or type on your keyboard) to spell it!<br/>
-          <small style="color:#475569;">Remember to listen for the long vowel sounds & silent "e"!</small>
+          Listen and spell word #${spellIdx + 1}! ${spellBlankMode ? 'Type the full word from memory — just like tomorrow\'s test!' : 'Pick only the right tiles and ignore the 4 decoy letters!'}
         </div>
 
         <div>
@@ -1558,25 +1664,56 @@
               🗣️ Hear in Sentence
             </button>
             <button class="hint-btn" onclick="showSpellHint()">
-              💡 Show Hint
+              💡 Phonics Hint
             </button>
           </div>
-          <p style="color:#475569;font-weight:bold;margin:10px 0 0;font-size:1.15rem;">
+          <p style="color:#475569;font-weight:bold;margin:10px 0 0;font-size:1.12rem;">
             "${item.sentence.replace(new RegExp(item.word, 'i'), '_____')}"
           </p>
         </div>
 
-        <div class="spell-slots">${slotsHTML}</div>
-        <div class="choices-grid">${tilesHTML}</div>
+        ${interactiveArea}
 
         <div class="feedback-msg" id="spell-feedback">
-          ${isComplete ? `🎉 Awesome! You spelled "${item.word}"!` : 'Tap the letter tiles in order! (Tap a box above to undo)'}
+          ${isComplete ? `🎉 Awesome! You spelled "${item.word}"!` : ''}
         </div>
 
-        ${isComplete ? `<button class="next-btn" onclick="nextSpellWord()">Next Word ➡️</button>` : ''}
         <div class="jump-strip">${jumpHTML}</div>
       `;
+
+      const inp = document.getElementById('spell-blank-input');
+      if (inp) inp.focus();
     }
+
+    window.toggleSpellBlankMode = function() {
+      spellBlankMode = !spellBlankMode;
+      initSpellWord();
+      renderSpellWordsMode();
+    };
+
+    window.submitSpellBlank = function(e) {
+      e.preventDefault();
+      const item = unit6Words[spellIdx];
+      const inp = document.getElementById('spell-blank-input');
+      const val = (inp ? inp.value : '').trim().toLowerCase();
+      const fb = document.getElementById('spell-feedback');
+      if (val === item.word) {
+        spellTyped = item.word.split('').map((ch, i) => ({ ch, id: i, used: true }));
+        playSuccessChord();
+        spellCompleted.add(spellIdx);
+        recordHit(3);
+        playAudioClip(`sent_${item.word}`, `${item.word}! ${item.sentence}`);
+        renderSpellWordsMode();
+      } else {
+        playErrorBuzz();
+        recordMiss();
+        if (fb) {
+          fb.className = 'feedback-msg error';
+          fb.textContent = `Not quite ("${val || '...'}")! Listen again, check for silent "e" or double letters, and try again!`;
+        }
+        if (inp) inp.select();
+      }
+    };
 
     window.jumpSpell = function(i) {
       spellIdx = i;
@@ -1590,7 +1727,7 @@
       if (fb) {
         fb.className = 'feedback-msg';
         fb.style.color = '#0369a1';
-        fb.textContent = `💡 Hint: ${item.hint}`;
+        fb.textContent = `💡 Hint: ${item.hint} (${item.word.length} letters)`;
       }
     };
 
@@ -1608,17 +1745,18 @@
         if (spellTyped.length === item.word.length) {
           playSuccessChord();
           spellCompleted.add(spellIdx);
-          awardStars(2);
+          recordHit(2);
           playAudioClip(`sent_${item.word}`, `${item.word}! ${item.sentence}`);
         }
         renderSpellWordsMode();
       } else {
         playErrorBuzz();
+        recordMiss();
         const fb = document.getElementById('spell-feedback');
         if (fb) {
           fb.className = 'feedback-msg error';
           fb.style.color = '';
-          fb.textContent = `Not quite! Listen to the next sound — try "${expectedChar.toUpperCase()}"!`;
+          fb.textContent = `Not "${tile.ch.toUpperCase()}"! Sound out the next letter carefully (or tap 💡 Phonics Hint).`;
         }
       }
     };
@@ -1639,29 +1777,49 @@
     };
 
     // =========================================================================
-    // MODE 4: TRICK WORDS TEST (house, right, place, together, only, move)
+    // MODE 4: TRICK WORDS TEST (Decoy Tiles + Blank Test Mode!)
     // =========================================================================
     function initTrickWord() {
       const item = trickWordsList[trickIdx];
       trickTyped = [];
-      trickShuffled = shuffleLetters(item.word);
+      trickShuffled = buildDecoyTiles(item.word, item.decoys);
     }
 
     function renderTrickMode() {
       const item = trickWordsList[trickIdx];
       if (trickShuffled.length === 0) initTrickWord();
 
-      const slotsHTML = item.word.split('').map((_, idx) => {
-        const entry = trickTyped[idx];
-        return `<div class="spell-slot ${entry ? 'filled' : ''}" onclick="removeTrickLetter(${idx})">${entry ? entry.ch : ''}</div>`;
-      }).join('');
-
-      const tilesHTML = trickShuffled.map((tile, idx) =>
-        `<button class="letter-tile ${tile.used ? 'used' : ''}" onclick="tapTrickLetter(${idx})">${tile.ch}</button>`
-      ).join('');
-
       const isComplete = trickTyped.length === item.word.length &&
                          trickTyped.map(t => t.ch).join('') === item.word;
+
+      let interactiveArea = '';
+      if (trickBlankMode) {
+        interactiveArea = isComplete ? `
+          <div style="font-size:2.6rem;font-weight:900;color:var(--primary-dark);margin:10px 0;">${item.word}</div>
+          <button class="next-btn" onclick="nextTrickWord()">Next Trick Word ➡️</button>
+        ` : `
+          <form class="dictation-form" onsubmit="submitTrickBlank(event)">
+            <input type="text" id="trick-blank-input" class="dictation-input" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="Type trick word..." autofocus />
+            <button type="submit" class="next-btn" style="margin-top:0;">Check ✅</button>
+          </form>
+        `;
+      } else {
+        const slotsHTML = item.word.split('').map((_, idx) => {
+          const entry = trickTyped[idx];
+          return `<div class="spell-slot ${entry ? 'filled' : ''}" onclick="removeTrickLetter(${idx})">${entry ? entry.ch : ''}</div>`;
+        }).join('');
+
+        const tilesHTML = trickShuffled.map((tile, idx) =>
+          `<button class="letter-tile ${tile.used ? 'used' : ''}" onclick="tapTrickLetter(${idx})">${tile.ch}</button>`
+        ).join('');
+
+        interactiveArea = `
+          <div class="decoy-badge">⚠️ Watch out! 4 tricky DECOY letters are hiding in the tiles!</div>
+          <div class="spell-slots">${slotsHTML}</div>
+          <div class="choices-grid">${tilesHTML}</div>
+          ${isComplete ? `<button class="next-btn" onclick="nextTrickWord()">Next Trick Word ➡️</button>` : ''}
+        `;
+      }
 
       const jumpHTML = trickWordsList.map((t, i) => `
         <button class="jump-pill ${i === trickIdx ? 'active' : ''} ${trickCompleted.has(i) ? 'done' : ''}" onclick="jumpTrick(${i})">
@@ -1671,12 +1829,17 @@
 
       stageEl.innerHTML = `
         <div class="progress-header">
-          <h2 class="mode-title">✨ 4. Unit 6 Trick Words (house, right, place, together, only, move)</h2>
-          <span class="step-pill">Trick Word ${trickIdx + 1} of ${trickWordsList.length}</span>
+          <h2 class="mode-title">✨ 4. Unit 6 Trick Words Challenge (6 Words)</h2>
+          <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+            <button class="mode-switch-btn ${trickBlankMode ? 'hard-on' : ''}" onclick="toggleTrickBlankMode()">
+              ${trickBlankMode ? '🔥 Type-From-Memory: ON' : '🔥 Switch to Type-From-Memory (No Tiles!)'}
+            </button>
+            <span class="step-pill">Trick Word ${trickIdx + 1} of ${trickWordsList.length}</span>
+          </div>
         </div>
 
         <div class="prompt-banner">
-          Listen and tap the letters in order (or type on your keyboard) to spell the Trick Word!
+          Listen and spell Trick Word #${trickIdx + 1}! Remember: Trick Words break phonics rules, so picture the letters in your mind!
         </div>
 
         <div>
@@ -1687,23 +1850,67 @@
             <button class="speak-word-btn" onclick="playAudioClip('sent_${item.word}', '${item.sentence.replace(/'/g, "\\'")}')">
               🗣️ Hear in Sentence
             </button>
+            <button class="hint-btn" onclick="showTrickHint()">
+              💡 Memory Hint
+            </button>
           </div>
-          <p style="color:#475569;font-weight:bold;margin:10px 0 0;font-size:1.15rem;">
+          <p style="color:#475569;font-weight:bold;margin:10px 0 0;font-size:1.12rem;">
             "${item.sentence.replace(new RegExp(item.word, 'i'), '_____')}"
           </p>
         </div>
 
-        <div class="spell-slots">${slotsHTML}</div>
-        <div class="choices-grid">${tilesHTML}</div>
+        ${interactiveArea}
 
         <div class="feedback-msg" id="trick-feedback">
-          ${isComplete ? `🎉 You spelled "${item.word}"!` : 'Tap the letter tiles in order! (Tap a box above to undo)'}
+          ${isComplete ? `🎉 You nailed "${item.word}"!` : ''}
         </div>
 
-        ${isComplete ? `<button class="next-btn" onclick="nextTrickWord()">Next Trick Word ➡️</button>` : ''}
         <div class="jump-strip">${jumpHTML}</div>
       `;
+
+      const inp = document.getElementById('trick-blank-input');
+      if (inp) inp.focus();
     }
+
+    window.toggleTrickBlankMode = function() {
+      trickBlankMode = !trickBlankMode;
+      initTrickWord();
+      renderTrickMode();
+    };
+
+    window.showTrickHint = function() {
+      const item = trickWordsList[trickIdx];
+      const fb = document.getElementById('trick-feedback');
+      if (fb) {
+        fb.className = 'feedback-msg';
+        fb.style.color = '#0369a1';
+        fb.textContent = `💡 Hint: ${item.hint}`;
+      }
+    };
+
+    window.submitTrickBlank = function(e) {
+      e.preventDefault();
+      const item = trickWordsList[trickIdx];
+      const inp = document.getElementById('trick-blank-input');
+      const val = (inp ? inp.value : '').trim().toLowerCase();
+      const fb = document.getElementById('trick-feedback');
+      if (val === item.word) {
+        trickTyped = item.word.split('').map((ch, i) => ({ ch, id: i, used: true }));
+        playSuccessChord();
+        trickCompleted.add(trickIdx);
+        recordHit(3);
+        playAudioClip(`sent_${item.word}`, `${item.word}! ${item.sentence}`);
+        renderTrickMode();
+      } else {
+        playErrorBuzz();
+        recordMiss();
+        if (fb) {
+          fb.className = 'feedback-msg error';
+          fb.textContent = `Not quite ("${val || '...'}")! Try again or tap 💡 Memory Hint!`;
+        }
+        if (inp) inp.select();
+      }
+    };
 
     window.jumpTrick = function(i) {
       trickIdx = i;
@@ -1725,16 +1932,18 @@
         if (trickTyped.length === item.word.length) {
           playSuccessChord();
           trickCompleted.add(trickIdx);
-          awardStars(2);
+          recordHit(2);
           playAudioClip(`sent_${item.word}`, `${item.word}! ${item.sentence}`);
         }
         renderTrickMode();
       } else {
         playErrorBuzz();
+        recordMiss();
         const fb = document.getElementById('trick-feedback');
         if (fb) {
           fb.className = 'feedback-msg error';
-          fb.textContent = `Careful! In "${item.word}", the next letter is "${expectedChar.toUpperCase()}"!`;
+          fb.style.color = '';
+          fb.textContent = `Watch out — "${tile.ch.toUpperCase()}" isn't the next letter! Try again or tap 💡 Memory Hint.`;
         }
       }
     };
@@ -1755,7 +1964,186 @@
     };
 
     // =========================================================================
-    // MODE 5: INTERACTIVE STUDY SHEET (Matches the 12/11 Review Sheet)
+    // MODE 5: GRADED 12/11 MINI PRACTICE TEST (10 Mixed Questions, No Hints!)
+    // =========================================================================
+    function buildExam() {
+      const randReview = shuffleArr(unit6Words).slice(0, 4);
+      const randTricks = shuffleArr(trickWordsList).slice(0, 3);
+      const randSounds = shuffleArr(soundsLabItems).slice(0, 2);
+
+      const ruleQ = {
+        kind: 'mc',
+        category: 'Mark-Up Rule',
+        prompt: 'Which word contains a Unit 6 v-e EXCEPTION where the vowel stays short?',
+        audio: 'word_olive',
+        choices: shuffleArr(['olive', 'bite', 'globe', 'athlete']),
+        answer: 'olive'
+      };
+
+      const qs = [
+        ...randSounds.map(s => ({
+          kind: 'mc',
+          category: 'Unit 6 Sound',
+          prompt: s.prompt,
+          audio: s.audio,
+          sentAudio: s.sentAudio,
+          choices: shuffleArr(s.choices),
+          answer: s.answer,
+          label: `Sound in "${s.word}"`
+        })),
+        ruleQ,
+        ...randReview.map(w => ({
+          kind: 'dictation',
+          category: 'Review Word Dictation',
+          prompt: `Listen and type the Unit 6 review word from memory!`,
+          audio: `word_${w.word}`,
+          sentAudio: `sent_${w.word}`,
+          sentence: w.sentence.replace(new RegExp(w.word, 'i'), '_____'),
+          answer: w.word,
+          label: `Spell "${w.word}"`
+        })),
+        ...randTricks.map(t => ({
+          kind: 'dictation',
+          category: 'Trick Word Dictation',
+          prompt: `Listen and type the Unit 6 Trick Word from memory!`,
+          audio: `word_${t.word}`,
+          sentAudio: `sent_${t.word}`,
+          sentence: t.sentence.replace(new RegExp(t.word, 'i'), '_____'),
+          answer: t.word,
+          label: `Trick word "${t.word}"`
+        }))
+      ];
+
+      examQuestions = shuffleArr(qs);
+      examIdx = 0;
+      examResults = [];
+      examFinished = false;
+      updateBadges();
+    }
+
+    function renderExamMode() {
+      if (examQuestions.length === 0) buildExam();
+
+      if (examFinished) {
+        const score = examResults.filter(r => r.correct).length;
+        const pct = Math.round((score / examQuestions.length) * 100);
+        if (pct >= 80) burstConfetti();
+
+        const rowsHTML = examResults.map((r, i) => `
+          <div class="report-row ${r.correct ? 'pass' : 'miss'}">
+            <span>${i + 1}. [${r.category}] ${r.label}</span>
+            <span>${r.correct ? `✅ ${r.given}` : `❌ You answered "${r.given || '(blank)'}" → Correct: "${r.expected}"`}</span>
+          </div>
+        `).join('');
+
+        stageEl.innerHTML = `
+          <div class="progress-header">
+            <h2 class="mode-title">🏆 12/11 Practice Test Report Card</h2>
+            <span class="step-pill">Score: ${score} / ${examQuestions.length} (${pct}%)</span>
+          </div>
+
+          <div class="prompt-banner">
+            ${pct === 100 ? '🌟 PERFECT 10/10! You are 100% READY for tomorrow\'s Fundations Unit 6 Test!' :
+              pct >= 80 ? `🎉 Great job! You scored ${score}/10 (${pct}%). Review any red items below!` :
+              `💪 Good practice! You scored ${score}/10. Study the red items below and try another test!`}
+          </div>
+
+          <div class="report-list">${rowsHTML}</div>
+
+          <button class="next-btn" onclick="retakeExam()">🔄 Take a Fresh 10-Question Test</button>
+        `;
+        return;
+      }
+
+      const q = examQuestions[examIdx];
+      let bodyHTML = '';
+      if (q.kind === 'mc') {
+        bodyHTML = `
+          <div class="choices-grid">
+            ${q.choices.map(ch =>
+              `<button class="choice-btn" onclick="submitExamMC('${ch.replace(/'/g, "\\'")}')">${ch}</button>`
+            ).join('')}
+          </div>
+        `;
+      } else {
+        bodyHTML = `
+          <p style="color:#475569;font-weight:bold;margin:8px 0 0;font-size:1.12rem;">"${q.sentence}"</p>
+          <form class="dictation-form" onsubmit="submitExamDictation(event)">
+            <input type="text" id="exam-input" class="dictation-input" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" placeholder="Type answer..." autofocus />
+            <button type="submit" class="next-btn" style="margin-top:0;">Submit Answer ➡️</button>
+          </form>
+        `;
+      }
+
+      stageEl.innerHTML = `
+        <div class="progress-header">
+          <h2 class="mode-title">🏆 5. Simulated 12/11 Test — ${q.category}</h2>
+          <span class="step-pill">Question ${examIdx + 1} of ${examQuestions.length}</span>
+        </div>
+
+        <div class="prompt-banner">${q.prompt}</div>
+
+        <div class="fundations-lines" style="padding:20px 34px;">
+          <div style="font-size:2.4rem;margin-bottom:8px;">📝🎧</div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;">
+            <button class="speak-word-btn" onclick="playAudioClip('${q.audio}', '${q.answer}')">
+              🔊 Hear Word / Sound
+            </button>
+            ${q.sentAudio ? `<button class="speak-word-btn" onclick="playAudioClip('${q.sentAudio}', '')">🗣️ Hear in Sentence</button>` : ''}
+          </div>
+        </div>
+
+        ${bodyHTML}
+
+        <div class="feedback-msg" style="color:#64748b;font-size:0.98rem;">
+          No hints during the Practice Test — do your best! Your report card appears after Question 10.
+        </div>
+      `;
+
+      const inp = document.getElementById('exam-input');
+      if (inp) inp.focus();
+    }
+
+    function advanceExam(given) {
+      const q = examQuestions[examIdx];
+      const isRight = given.trim().toLowerCase() === q.answer.trim().toLowerCase();
+      examResults.push({
+        category: q.category,
+        label: q.label || q.prompt.slice(0, 48),
+        given,
+        expected: q.answer,
+        correct: isRight
+      });
+      if (isRight) {
+        playChime(640, 'sine', 0.14, 0.2);
+        recordHit(2);
+      } else {
+        playChime(320, 'triangle', 0.14, 0.15);
+        recordMiss();
+      }
+      examIdx++;
+      if (examIdx >= examQuestions.length) examFinished = true;
+      updateBadges();
+      renderExamMode();
+    }
+
+    window.submitExamMC = function(chosen) {
+      advanceExam(chosen);
+    };
+
+    window.submitExamDictation = function(e) {
+      e.preventDefault();
+      const inp = document.getElementById('exam-input');
+      advanceExam(inp ? inp.value : '');
+    };
+
+    window.retakeExam = function() {
+      buildExam();
+      renderExamMode();
+    };
+
+    // =========================================================================
+    // MODE 6: INTERACTIVE STUDY SHEET
     // =========================================================================
     function renderChartMode() {
       stageEl.innerHTML = `
@@ -1796,7 +2184,7 @@
             <div style="display:flex;flex-wrap:wrap;gap:8px;">
               ${unit6Words.map((w, i) => `
                 <button class="speak-word-btn" style="padding:6px 12px;font-size:0.95rem;margin-top:0;" onclick="playAudioClip('word_${w.word}', '${w.word}')">
-                  ${i + 1}. ${w.word}<span class="mini-tag ${w.type === 'exception' ? 'ex' : ''}">${w.tag}</span>
+                  ${i + 1}. ${w.word}<span class="mini-tag ${w.tag.includes('ex') ? 'ex' : ''}">${w.tag}</span>
                 </button>
               `).join('')}
             </div>
@@ -1830,30 +2218,29 @@
     }
 
     // =========================================================================
-    // KEYBOARD SUPPORT FOR SPELLING MODES (Desktop/Laptop Friendly!)
+    // KEYBOARD SUPPORT FOR TILE MODES
     // =========================================================================
     window.addEventListener('keydown', (e) => {
+      if (document.activeElement && document.activeElement.tagName === 'INPUT') return;
       if (currentMode !== 'spellwords' && currentMode !== 'trick') return;
       const key = e.key.toLowerCase();
 
-      if (currentMode === 'spellwords') {
+      if (currentMode === 'spellwords' && !spellBlankMode) {
         const item = unit6Words[spellIdx];
         const isComplete = spellTyped.length === item.word.length;
-        if (key === 'enter' && isComplete) {
-          nextSpellWord();
-        } else if (key === 'backspace' && spellTyped.length > 0 && !isComplete) {
+        if (key === 'enter' && isComplete) nextSpellWord();
+        else if (key === 'backspace' && spellTyped.length > 0 && !isComplete) {
           e.preventDefault();
           removeSpellLetter(spellTyped.length - 1);
         } else if (/^[a-z]$/.test(key) && !isComplete) {
           const matchIdx = spellShuffled.findIndex(t => !t.used && t.ch === key);
           if (matchIdx !== -1) tapSpellLetter(matchIdx);
         }
-      } else if (currentMode === 'trick') {
+      } else if (currentMode === 'trick' && !trickBlankMode) {
         const item = trickWordsList[trickIdx];
         const isComplete = trickTyped.length === item.word.length;
-        if (key === 'enter' && isComplete) {
-          nextTrickWord();
-        } else if (key === 'backspace' && trickTyped.length > 0 && !isComplete) {
+        if (key === 'enter' && isComplete) nextTrickWord();
+        else if (key === 'backspace' && trickTyped.length > 0 && !isComplete) {
           e.preventDefault();
           removeTrickLetter(trickTyped.length - 1);
         } else if (/^[a-z]$/.test(key) && !isComplete) {
@@ -1876,13 +2263,13 @@
     resizeCanvas();
 
     function burstConfetti() {
-      const pieces = Array.from({ length: 80 }, () => ({
+      const pieces = Array.from({ length: 85 }, () => ({
         x: Math.random() * canvas.width,
         y: -20 - Math.random() * 200,
         size: 8 + Math.random() * 8,
         vy: 3 + Math.random() * 4,
         vx: -2 + Math.random() * 4,
-        color: ['#0d9488', '#0284c7', '#f59e0b', '#16a34a', '#db2777'][Math.floor(Math.random() * 5)],
+        color: ['#0d9488', '#0284c7', '#f59e0b', '#16a34a', '#db2777', '#ea580c'][Math.floor(Math.random() * 6)],
         rot: Math.random() * 360
       }));
       let frames = 0;
@@ -1926,9 +2313,10 @@
 
     function renderCurrentMode() {
       if (currentMode === 'wordlist') renderWordListMode();
-      else if (currentMode === 'sounds') renderSoundsMode();
+      else if (currentMode === 'sounds') { sndRevealed = false; renderSoundsMode(); }
       else if (currentMode === 'spellwords') { initSpellWord(); renderSpellWordsMode(); }
       else if (currentMode === 'trick') { initTrickWord(); renderTrickMode(); }
+      else if (currentMode === 'exam') renderExamMode();
       else if (currentMode === 'chart') renderChartMode();
     }
 
